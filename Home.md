@@ -38,7 +38,7 @@ PRAGMA-ENT has support from Internet2, National Institute of Information and Com
 
 ## Documentation
 
-* How to participate
+* [How to participate](https://github.com/pragmagrid/pragma_ent/wiki/How-to-participate)
 * Current Projects
 * Past Projects
 * FAQ
