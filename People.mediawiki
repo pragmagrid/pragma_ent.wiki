@@ -1,0 +1,60 @@
+PRAGMA-ENT is led by Maurício Tsugawa (UF) and Kohei Ichikawa (NAIST) and involves many PRAGMA researchers:
+
+{|
+| Member || Institution || Country
+|-
+| Kejun (Kevin) Dong || Computer Network Information Center – Chinese Academy of Sciences || China
+|-
+| Yongmao Ren || Computer Network Information Center – Chinese Academy of Sciences || China
+|-
+| James Williams || Indiana University || USA
+|-
+| Jennifer M. Schopf || Indiana University || USA
+|-
+| Xiaohui Wei || Jilin University || China
+|-
+| Putchong Uthayopas || Kasetsart University || Thailand
+|-
+| Jin Tanaka || National Institute of Information and Communications Technology || Japan
+|-
+| Kohei Ichikawa || Nara Institute of Science and Technology (NAIST) || Japan
+|-
+| Pongsakorn U-chupala || Nara Institute of Science and Technology (NAIST) || Japan
+|-
+|Chawanat Nakasan || Nara Institute of Science and Technology (NAIST) || Japan
+|-
+|Fang-Pang Lin || National Applied Research Laboratories || Taiwan
+|-
+|Jen-Wei Hu || National Applied Research Laboratories || Taiwan
+|-
+|Te-Lung Liu || National Applied Research Laboratories || Taiwan
+|-
+|Li-Chi Ku || National Applied Research Laboratories || Taiwan
+|-
+|Atsuko Takefusa || National Industrial Science and Technology (AIST) || Japan
+|-
+|Yoshio Tanaka || National Industrial Science and Technology (AIST) || Japan
+|-
+|Jason Haga || National Industrial Science and Technology (AIST) || Japan
+|-
+|Hiroaki Yamanaka || National Institute of Information and Communications Technology || Japan
+|-
+|Eiji Kawai || National Institute of Information and Communications Technology || Japan
+|-
+|Shinji Shimojo || Osaka University || Japan
+|-
+|Susumu Date || Osaka University || Japan
+|-
+|Yasuhiro Watashiba || Osaka University || Japan
+|-
+|Yoshiyuki Kido || Osaka University || Japan
+|-
+|Luca Clementi || University of California San Diego || USA
+|-
+|Philip Papadopoulos || University of California San Diego || USA
+|-
+|Maurício Tsugawa || University of Florida || USA
+|-
+|Peter Arzberger || National Science Foundation || USA
+|-
+|}
