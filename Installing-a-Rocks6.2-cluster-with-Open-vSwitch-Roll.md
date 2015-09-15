@@ -21,7 +21,7 @@ Install the Open vSwitch Roll by the following commands.
 
     rocks add roll openvswitch-2.3.1-0.x86_64.disk1.iso
     rocks enable roll openvswitch
-    cd /eport/rocks/install
+    cd /export/rocks/install
     rocks create distro
 
 Confirm the output of the following command.
