@@ -24,6 +24,17 @@ Install the Open vSwitch Roll by the following commands.
     cd /export/rocks/install
     rocks create distro
 
+Modify /export/rocks/install/rocks-dist/x86_64/build/graphs/default/openvswitch.xml. The edge tag must be closed. This is a bug on Open vSwitch Roll. This will be fixed soon.
+
+Before:
+
+    <edge from="base" to="openvswitch" cond="openvswitch">
+
+After:
+
+    <edge from="base" to="openvswitch" cond="openvswitch" />
+
+
 Confirm the output of the following command.
 
     rocks run roll openvswitch
