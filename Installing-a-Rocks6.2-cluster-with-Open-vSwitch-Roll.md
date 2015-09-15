@@ -53,7 +53,7 @@ To support Open vSwitch Roll, Base Roll needs to be updated.
     git checkout rocks-6.2-ovs
     cd src/rocks-pylib
     make rpm
-    yum update ../../RPMS/noarch/rocks-pylibxxxx.rpm
+    yum update ../../RPMS/noarch/rocks-pylib-6.2-2.noarch.rpm
 
 ## Reinstalling worker nodes
 Repeat the following command for each worker node.
