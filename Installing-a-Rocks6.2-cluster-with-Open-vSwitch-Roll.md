@@ -47,7 +47,7 @@ If the output of the above command is fine, run the following command.
 
 To support Open vSwitch Roll, Base Roll needs to be updated.
 
-    cd /export/home/repository
+    cd /export/home/repositories
     git clone https://github.com/rocksclusters/base.git
     git checkout rocks-6.2-ovs
     cd base/src/rocks-pylib
