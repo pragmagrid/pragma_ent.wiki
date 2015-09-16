@@ -6,7 +6,7 @@ For the installation of the Rocks 6.2, see the document of Rocks: http://central
 KVM Roll is recommended to be installed to host virtual machines to be connected to ENT.
 
 ## Build Open vSwitch Roll
-Login the frontend of Rocks6.2 cluster as a root, and follow the following command lines to build the Open vSwitch Roll.
+Login the physical frontend of Rocks6.2 cluster as a root, and follow the following command lines to build the Open vSwitch Roll.
 
     mkdir /export/home/repositories
     cd /export/home/repositories
