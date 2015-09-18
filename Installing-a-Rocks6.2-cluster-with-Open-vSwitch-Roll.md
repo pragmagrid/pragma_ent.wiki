@@ -66,7 +66,7 @@ Repeat the following command for each worker node.
     rocks set host boot vm-container-0-0 action=install
     ssh vm-container-0-0 "shutdown -r now" 
  
-# Configuration
+# Configuration of Open vSwitch Bridge
 
 ## Add a subnet for openflow network
 Run the following command on the frontend.
@@ -130,3 +130,13 @@ Repeat for the vm-containers.
     rocks report host interface vm-container-0-1
     rocks sync host network vm-container-0-1
     ...
+
+
+# Configuration of Virtual Cluster
+If you would like to your virtual cluster to join the OpenFlow network, run these commands.
+
+    rocks add host interface frontend-0-0-1 ovs subnet=openflow mac=`rocks report vm nextmac`
+    rocks add host interface hosted-vm-0-0-1 ovs subnet=openflow mac=`rocks report vm nextmac`
+
+    rocks sync config frontend-0-0-1
+    rocks sync config hosted-vm-0-0-1
