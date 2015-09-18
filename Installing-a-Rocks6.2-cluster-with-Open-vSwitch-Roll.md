@@ -43,7 +43,7 @@ If the output of the above command is fine, run the following command.
 
     rocks run roll openvswitch | sh
 
-Install openvswitch rpms
+Install openvswitch RPMs.
 
     cd /export/home/repositories/openvswitch/RPMS/x86_64
     rpm -ivh kmod-openvswitch-2.3.1-1.el6.x86_64.rpm openvswitch-2.3.1-1.x86_64.rpm openvswitch-command-plugins-1-3.x86_64.rpm
@@ -68,4 +68,26 @@ Repeat the following command for each worker node.
  
 # Configuration
 
-# 
+## Add a subnet for openflow network
+Run the following command on the frontend.
+The address specified in the command will not be used. But, you should assign an unique IP range.
+
+    rocks add network openflow subnet=192.168.0.0 netmask=255.255.255.0
+
+## Add an Open vSwitch bridges
+Add an bridge device on frontend node. "<frontend>" needs to be replaced with your cluster name. "tcp:xxx.xxx.xxx.xxx:xxxx" needs to be replaced with your OpenFlow controller address and port.
+
+    rocks add host interface <frontend> br0 subnet=openflow module=ovs-bridge
+    rocks set host interface options <frontend> br0 options='set-fail-mode $DEVICE secure -- set bridge $DEVICE protocol=OpenFlow10 -- set-controller $DEVICE tcp:xxx.xxx.xxx.xxx:xxxx'
+
+Add bridge devices on the vm-container nodes.
+
+    rocks add host interface vm-container-0-0 br0 subnet=openflow module=ovs-bridge
+    rocks set host interface options vm-container-0-0 br0 options='set-fail-mode $DEVICE secure -- set bridge $DEVICE protocol=OpenFlow10 -- set-controller $DEVICE tcp:xxx.xxx.xxx.xxx:xxxx'
+
+    rocks add host interface vm-container-0-1 br0 subnet=openflow module=ovs-bridge
+    rocks set host interface options vm-container-0-1 br0 options='set-fail-mode $DEVICE secure -- set bridge $DEVICE protocol=OpenFlow10 -- set-controller $DEVICE tcp:xxx.xxx.xxx.xxx:xxxx'
+    ...
+    (repeat for all vm-container nodes)
+
+## 
