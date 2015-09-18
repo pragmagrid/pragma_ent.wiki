@@ -43,6 +43,11 @@ If the output of the above command is fine, run the following command.
 
     rocks run roll openvswitch | sh
 
+Install openvswitch rpms
+
+    cd /export/home/repositories/openvswitch/RPMS/x86_64
+    rpm -ivh kmod-openvswitch-2.3.1-1.el6.x86_64.rpm openvswitch-2.3.1-1.x86_64.rpm openvswitch-command-plugins-1-3.x86_64.rpm
+
 ## Updating Base Roll to support Open vSwitch Roll
 
 To support Open vSwitch Roll, Base Roll needs to be updated.
