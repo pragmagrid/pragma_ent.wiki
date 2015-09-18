@@ -141,7 +141,7 @@ Repeat for the vm-containers.
 
 
 # Configuration of Virtual Cluster
-If you would like to your virtual cluster to join the OpenFlow network, run these commands. These commands add another network interface to the VMs. We recommend to leave default public and private network  
+If you would like to your virtual cluster to join the OpenFlow network, run these commands. These commands add another network interface to the VMs. We recommend to leave default public and private network as it is.
 Please remember you need to shutdown the virtual cluster before running the following commands.
 
     rocks add host interface frontend-0-0-0 ovs subnet=openflow mac=`rocks report vm nextmac`
