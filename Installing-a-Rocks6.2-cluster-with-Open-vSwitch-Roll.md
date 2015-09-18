@@ -129,3 +129,4 @@ Repeat for the vm-containers.
 
     rocks report host interface vm-container-0-1
     rocks sync host network vm-container-0-1
+    ...
