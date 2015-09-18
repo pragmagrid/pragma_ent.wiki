@@ -43,10 +43,18 @@ If the output of the above command is fine, run the following command.
 
     rocks run roll openvswitch | sh
 
-Install openvswitch RPMs.
+Check if the RPMs are installed properly.
+
+    # rpm -qa | grep openvswitch
+    openvswitch-2.3.1-1.x86_64
+    kmod-openvswitch-2.3.1-1.el6.x86_64
+    roll-openvswitch-usersguide-2.3.1-0.x86_64
+    openvswitch-command-plugins-1-3.x86_64
+
+If the RPMs are not installed, run the following:
 
     cd /export/home/repositories/openvswitch/RPMS/x86_64
-    rpm -ivh kmod-openvswitch-2.3.1-1.el6.x86_64.rpm openvswitch-2.3.1-1.x86_64.rpm openvswitch-command-plugins-1-3.x86_64.rpm
+    rpm -ivh *.rpm
 
 ## Updating Base Roll to support Open vSwitch Roll
 
@@ -133,10 +141,15 @@ Repeat for the vm-containers.
 
 
 # Configuration of Virtual Cluster
-If you would like to your virtual cluster to join the OpenFlow network, run these commands.
+If you would like to your virtual cluster to join the OpenFlow network, run these commands. These commands add another network interface to the VMs. We recommend to leave default public and private network  
+Please remember you need to shutdown the virtual cluster before running the following commands.
 
-    rocks add host interface frontend-0-0-1 ovs subnet=openflow mac=`rocks report vm nextmac`
-    rocks add host interface hosted-vm-0-0-1 ovs subnet=openflow mac=`rocks report vm nextmac`
+    rocks add host interface frontend-0-0-0 ovs subnet=openflow mac=`rocks report vm nextmac`
+    rocks add host interface hosted-vm-0-0-0 ovs subnet=openflow mac=`rocks report vm nextmac`
+    rocks add host interface hosted-vm-0-1-0 ovs subnet=openflow mac=`rocks report vm nextmac`
+    ...
 
-    rocks sync config frontend-0-0-1
-    rocks sync config hosted-vm-0-0-1
+    rocks sync config frontend-0-0-0
+    rocks sync config hosted-vm-0-0-0
+    rocks sync config hosted-vm-0-1-0
+    ...
