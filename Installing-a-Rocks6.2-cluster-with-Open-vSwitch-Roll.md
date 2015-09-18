@@ -75,7 +75,7 @@ The address specified in the command will not be used. But, you should assign an
     rocks add network openflow subnet=192.168.0.0 netmask=255.255.255.0
 
 ## Add an Open vSwitch bridges
-Add an bridge device on frontend node. `<frontend>` needs to be replaced with your cluster name. "tcp:xxx.xxx.xxx.xxx:xxxx" needs to be replaced with your OpenFlow controller address and port.
+Add an bridge device on frontend node. `<frontend>` needs to be replaced with your cluster name. `tcp:xxx.xxx.xxx.xxx:xxxx` needs to be replaced with your OpenFlow controller address and port.
 
     rocks add host interface <frontend> br0 subnet=openflow module=ovs-bridge
     rocks set host interface options <frontend> br0 options='set-fail-mode $DEVICE secure -- set bridge $DEVICE protocol=OpenFlow10 -- set-controller $DEVICE tcp:xxx.xxx.xxx.xxx:xxxx'
@@ -90,5 +90,42 @@ Add bridge devices on the vm-container nodes.
     ...
     (repeat for all vm-container nodes)
 
-## 
+## Add physical link connecting to the Open vSwitch
 
+If the physical network device you want to add the host has not appeared yet on the `rocks list host interface`, run the following commands. `eth2` and `eth1` needs to be replace the network devices you want to connect. In the example, eth2 is used on the frontend and eth1 is used for the other vm-container nodes.
+
+    rocks add host interface <frontend> eth2 subnet=openflow module=ovs-link
+    rocks add host interface vm-container-0-0 eth1 subnet=openflow module=ovs-link
+    rocks add host interface vm-container-0-1 eth1 subnet=openflow module=ovs-link
+    ...
+    (repeat for all vm-container nodes)
+
+If the physical network devices have already appeared on the `rocks list host interface`, run the following commands.
+
+    rocks set host interface module <frontend> eth2 ovs-link
+    rocks set host interface subnet <frontend> eth2 openflow
+
+    rocks set host interface module vm-container-0-0 eth1 ovs-link
+    rocks set host interface subnet vm-container-0-0 eth1 openflow
+
+    rocks set host interface module vm-container-0-1 eth1 ovs-link
+    rocks set host interface subnet vm-container-0-1 eth1 openflow
+    ...
+    (repeat for all vm-container nodes)
+
+## Sync the config
+Confirm the network configuration.
+
+    rocks report host interface <frontend>
+
+Then, run the sync command.
+
+    rocks sync host network <frontend>
+
+Repeat for the vm-containers.
+
+    rocks report host interface vm-container-0-0
+    rocks sync host network vm-container-0-0
+
+    rocks report host interface vm-container-0-1
+    rocks sync host network vm-container-0-1
