@@ -7,4 +7,4 @@
 * [People](https://github.com/pragmagrid/pragma_ent/wiki/People)
 * [FAQ](https://github.com/pragmagrid/pragma_ent/wiki/FAQ)
 * Documents
-    * [Installing Rocks6.2 cluster with Open vSwitch Roll](https://github.com/pragmagrid/pragma_ent/wiki/Installing-a-Rocks6.2-cluster-with-Open-vSwitch-Roll)
+    * [Installing Rocks6.2 cluster with Open vSwitch Roll](https://github.com/pragmagrid/pragma_ent/wiki/Installing-Rocks6.2-cluster-with-Open-vSwitch-Roll)
