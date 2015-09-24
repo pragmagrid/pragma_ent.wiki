@@ -1,5 +1,5 @@
 # Installation
-## Installing a Rocks 6.2 cluster
+## Installing Rocks 6.2 cluster
 Install your Rocks 6.2 cluster. Currently, Open vSwitch Roll is only available on Rocks 6.2.
 For the installation of the Rocks 6.2, see the document of Rocks: http://central6.rocksclusters.org/roll-documentation/base/6.2/
 
@@ -23,17 +23,6 @@ Install the Open vSwitch Roll by the following commands.
     rocks enable roll openvswitch
     cd /export/rocks/install
     rocks create distro
-
-Modify /export/rocks/install/rocks-dist/x86_64/build/graphs/default/openvswitch.xml. The edge tag must be closed. This is a bug on Open vSwitch Roll. This will be fixed soon.
-
-Before:
-
-    <edge from="base" to="openvswitch" cond="openvswitch">
-
-After:
-
-    <edge from="base" to="openvswitch" cond="openvswitch" />
-
 
 Confirm the output of the following command.
 
@@ -140,7 +129,7 @@ Repeat for the vm-containers.
     ...
 
 
-# Configuration of Virtual Cluster
+# Configuration for Virtual Cluster
 If you would like to your virtual cluster to join the OpenFlow network, run these commands. These commands add another network interface to the VMs. We recommend to leave default public and private network as it is.
 Please remember you need to shutdown the virtual cluster before running the following commands.
 
