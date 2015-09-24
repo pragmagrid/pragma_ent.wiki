@@ -11,6 +11,10 @@ PRAGMA-ENT is led by Maurício Tsugawa (UF) and Kohei Ichikawa (NAIST) and invol
 |-
 | Jennifer M. Schopf || Indiana University || USA
 |-
+| John Hicks || Indiana University || USA
+|-
+| Quan Zhou || Indiana University || USA
+|-
 | Xiaohui Wei || Jilin University || China
 |-
 | Putchong Uthayopas || Kasetsart University || Thailand
