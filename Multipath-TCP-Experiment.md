@@ -4,11 +4,11 @@ Our objective is to design and develop a software-defined network (SDN) solution
 
 We currently have developed a very simple topological algorithm and implemented it into a POX-based controller, Simple Multipath OpenFlow Controller (smoc).
 
-== Architecture of smoc ==
+## Architecture of smoc
 
 (TODO)
 
-== Current Progress ==
+## Current Progress
 
 We have achieved a topological routing algorithm. While this works very well in data centers or LANs, it does not fare very well on WANs such as PRAGMA-ENT. Testing on LANs indicated that smoc can quickly take advantage of the network and achieve maximum throughput. On the other hand, in PRAGMA-ENT, smoc takes a long time to achieve higher performance. We suspect that it is due to TCP congestion control mechanism.
 
