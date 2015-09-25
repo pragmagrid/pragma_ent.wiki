@@ -1,11 +1,11 @@
-# Installation of Rocks with Open vSwitch Roll
-## Installing Rocks 6.2 cluster
+## Installation of Rocks with Open vSwitch Roll
+### Installing Rocks 6.2 cluster
 Install your Rocks 6.2 cluster. Currently, Open vSwitch Roll is only available on Rocks 6.2.
 For the installation of the Rocks 6.2, see the document of Rocks: http://central6.rocksclusters.org/roll-documentation/base/6.2/
 
 KVM Roll is recommended to be installed to host virtual machines to be connected to ENT.
 
-## Build Open vSwitch Roll
+### Build Open vSwitch Roll
 Login the physical frontend of Rocks6.2 cluster as a root, and follow the following command lines to build the Open vSwitch Roll.
 
     mkdir /export/home/repositories
@@ -16,7 +16,7 @@ Login the physical frontend of Rocks6.2 cluster as a root, and follow the follow
 
 These commands will create Open vSwitch Roll, openvswitch-2.3.1-0.x86_64.disk1.iso.
 
-## Installing Open vSwitch Roll
+### Installing Open vSwitch Roll
 Install the Open vSwitch Roll by the following commands.
 
     rocks add roll openvswitch-2.3.1-0.x86_64.disk1.iso
@@ -45,7 +45,7 @@ If the RPMs are not installed, run the following:
     cd /export/home/repositories/openvswitch/RPMS/x86_64
     rpm -ivh *.rpm
 
-## Updating Base Roll to support Open vSwitch Roll
+### Updating Base Roll to support Open vSwitch Roll
 
 To support Open vSwitch Roll, Base Roll needs to be updated.
 
@@ -57,21 +57,23 @@ To support Open vSwitch Roll, Base Roll needs to be updated.
     make rpm
     yum update ../../RPMS/noarch/rocks-pylib-6.2-2.noarch.rpm
 
-## Reinstalling worker nodes
+### Reinstalling worker nodes
 Repeat the following command for each worker node.
 
     rocks set host boot vm-container-0-0 action=install
     ssh vm-container-0-0 "shutdown -r now" 
- 
-# Configuration of Open vSwitch Bridge
 
-## Add a subnet for openflow network
+***
+
+## Configuration of Open vSwitch Bridge
+
+### Add a subnet for openflow network
 Run the following command on the frontend.
 The address specified in the command will not be used. But, you should assign an unique IP range.
 
     rocks add network openflow subnet=192.168.0.0 netmask=255.255.255.0
 
-## Add an Open vSwitch bridges
+### Add an Open vSwitch bridges
 Add an bridge device on frontend node. `<frontend>` needs to be replaced with your cluster name. `tcp:xxx.xxx.xxx.xxx:xxxx` needs to be replaced with your OpenFlow controller address and port.
 
     rocks add host interface <frontend> br0 subnet=openflow module=ovs-bridge
@@ -87,7 +89,7 @@ Add bridge devices on the vm-container nodes.
     ...
     (repeat for all vm-container nodes)
 
-## Add physical link connecting to the Open vSwitch
+### Add physical link connecting to the Open vSwitch
 
 If the physical network device you want to add the host has not appeared yet on the `rocks list host interface`, run the following commands. `eth2` and `eth1` needs to be replace the network devices you want to connect. In the example, eth2 is used on the frontend and eth1 is used for the other vm-container nodes.
 
@@ -110,7 +112,7 @@ If the physical network devices have already appeared on the `rocks list host in
     ...
     (repeat for all vm-container nodes)
 
-## Sync the config
+### Sync the config
 Confirm the network configuration.
 
     rocks report host interface <frontend>
@@ -128,8 +130,9 @@ Repeat for the vm-containers.
     rocks sync host network vm-container-0-1
     ...
 
+***
 
-# Configuration for Virtual Cluster
+## Configuration for Virtual Cluster
 If you would like to your virtual cluster to join the OpenFlow network, run these commands. These commands add another network interface to the VMs. We recommend to leave default public and private network as it is.
 Please remember you need to shutdown the virtual cluster before running the following commands.
 
