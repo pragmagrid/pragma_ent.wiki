@@ -4,6 +4,8 @@ See the document of perfSONAR guide: [http://docs.perfsonar.net/install_centos_n
 
 ## Participating in the centrally configured mesh for ENT
 
+Ask ENT administrators to add your host in the central configuration file. Then, follow the instruction below.
+
 Edit '/opt/perfsonar_ps/mesh_config/etc/agent_configuration.conf' and add the following lines.
 
     <mesh>
