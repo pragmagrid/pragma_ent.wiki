@@ -52,4 +52,4 @@ Run the following command.
 
     /opt/perfsonar_ps/mesh_config/bin/generate_configuration
 
-You can see a throughput test configuration automatically added to the host on the Web UI of perfSONAR.
+You can see a throughput test configuration added automatically to your host via the perfSONAR Web UI.
