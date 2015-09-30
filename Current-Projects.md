@@ -1,7 +1,7 @@
 ## [Multipath TCP Experiment](https://github.com/pragmagrid/pragma_ent/wiki/Multipath-TCP-Experiment)
 
 The objective of this project is to design and develop a software-defined network (SDN) solution to achieve true multipath routing for MPTCP by independently routing multiple subflows through multiple paths.
-[See more.](https://github.com/pragmagrid/pragma_ent/wiki/Multipath-TCP-Experiment)
+[Read more.](https://github.com/pragmagrid/pragma_ent/wiki/Multipath-TCP-Experiment)
 
 ## [Multipath GridFTP](https://github.com/pragmagrid/pragma_ent/wiki/Multipath-GridFTP)
 
