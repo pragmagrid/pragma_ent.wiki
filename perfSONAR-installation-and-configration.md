@@ -51,3 +51,5 @@ Edit '/opt/perfsonar_ps/mesh_config/etc/agent_configuration.conf' and add the fo
 Run the following command.
 
     /opt/perfsonar_ps/mesh_config/bin/generate_configuration
+
+You can see a throughput test configuration automatically added to the host on the Web UI of perfSONAR.
