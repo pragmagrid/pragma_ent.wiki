@@ -3,9 +3,9 @@
 ### Environment
 
 We recommend that the host for perfSONAR should have at least two network interfaces.
-One is for the internet connection and management (NATed private network works), the other is for ENT connection. Your perfSONAR host needs to download a central configuration file via the internet. But, ENT is basically an isolated local network. You cannot use ENT to download the central configuration file. The network interface for ENT should be connected to an OpenFlow switch or Open vSwitch participating to ENT data plane.
+One is for the internet connection and management (NATed private network works), the other is for ENT connection. Your perfSONAR host needs to download a central configuration file via the internet. But, ENT is basically an isolated local network. You cannot use ENT to download the central configuration file.
 
-If you plan to use VM, use the following configuration in the libvirt XML to connect the virtual interface to an Open vSwitch. `br0` and mac address need to be replaced with actual values.
+The network interface for ENT should be connected to an OpenFlow switch or Open vSwitch participating to ENT data plane. If you plan to use a VM, use the following configuration in the libvirt XML to connect the virtual interface to an Open vSwitch. `br0` and mac address need to be replaced with actual values.
 
     <interface type='bridge'>
       <mac address='xx:xx:xx:xx:xx:xx'/>
