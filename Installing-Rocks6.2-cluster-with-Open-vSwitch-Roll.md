@@ -1,4 +1,7 @@
 ## Installation of Rocks with Open vSwitch Roll
+### Environment
+![Recommended environment for Rocks with ENT ](https://raw.githubusercontent.com/wiki/pragmagrid/pragma_ent/images/Rocks-ENT-env.png)
+
 ### Installing Rocks 6.2 cluster
 Install your Rocks 6.2 cluster. Currently, Open vSwitch Roll is only available on Rocks 6.2.
 For the installation of the Rocks 6.2, see the document of Rocks: http://central6.rocksclusters.org/roll-documentation/base/6.2/
