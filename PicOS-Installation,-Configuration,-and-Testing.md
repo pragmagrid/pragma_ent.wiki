@@ -1,11 +1,11 @@
-PicOS
+# PicOS
 
 PicOS is the interface between your local switch and the ENT network. Below is the recommended installation and configuration process. The expanded documentation is located at
 	http://www.pica8.com/document/v2.3/html/picos-getting-started-and-upgraded-guide/#1640578
 
 This walkthrough will describe the necessary steps towards installing, configuring, and testing PicOS.
 
-1) Installation
+# Installation
 
 Initial configuration of the switch requires you to connect either a terminal or computer to the switch via the console port. Once connected, assign an IP address to the management port and establish an IP route to the gateway. Important things to know: 
 The console port provides serial access to the switch. 
@@ -48,48 +48,54 @@ Below is a display of the boot-up output message:
     Capacity: 495.1 MB = 0.4 GB (1014048 x 512)
     Hit any key to stop autoboot: 5
 
-2) Configuration
+# Configuration
+
 Once PicOS is installed, you will need to assign an IP address to connect to the switch and configure it for testing with the ENT. 
 
-Assign an IP address and Connect with SSH 
+## Assign an IP address and Connect with SSH 
+
 The easiest way to configure an IP address to use the Linux shell commands. An alternative would be to log in the CLI via the command cli and assign an IP address through the CLI. 
 Once the Switch has an IP address, you can access it via SSH. 
 Here is an example with a DHCP server available:
-admin@PicOS-OVS$sudo ifdown eth0 && sudo ifup -v eth0
-Internet Systems Consortium DHCP Client 4.2.4
-Copyright 2004-2012 Internet Systems Consortium.
-All rights reserved.
-For info, please visit https://www.isc.org/software/dhcp/
-Listening on LPF/eth0/08:9e:01:53:78:86
-Sending on   LPF/eth0/08:9e:01:53:78:86
-Sending on   Socket/fallback
-DHCPRELEASE on eth0 to 172.16.0.1 port 67
-Configuring interface eth0=eth0 (inet)
-run-parts --verbose /etc/network/if-pre-up.d
-run-parts: executing /etc/network/if-pre-up.d/ethtool
-dhclient -1 -v -pf /run/dhclient.eth0.pid -lf /var/lib/dhcp/dhclient.eth0.leases eth0   
-Internet Systems Consortium DHCP Client 4.2.4
-Copyright 2004-2012 Internet Systems Consortium.
-All rights reserved.
-For info, please visit https://www.isc.org/software/dhcp/
-Listening on LPF/eth0/08:9e:01:53:78:86
-Sending on   LPF/eth0/08:9e:01:53:78:86
-Sending on   Socket/fallback
-DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 2
-DHCPREQUEST on eth0 to 255.255.255.255 port 67
-DHCPOFFER from 172.16.0.1
-DHCPACK from 172.16.0.1
-bound to 172.16.0.126 -- renewal in 70452 seconds.
-run-parts --verbose /etc/network/if-up.d
-run-parts: executing /etc/network/if-up.d/ethtool
-run-parts: executing /etc/network/if-up.d/mountnfs
-run-parts: executing /etc/network/if-up.d/ntpdate
-run-parts: executing /etc/network/if-up.d/openssh-server
-run-parts: executing /etc/network/if-up.d/upstart
-Once an IP addrress has been assigned, connecct to the switch via ssh on an open terminal.
+
+    admin@PicOS-OVS$sudo ifdown eth0 && sudo ifup -v eth0
+    Internet Systems Consortium DHCP Client 4.2.4
+    Copyright 2004-2012 Internet Systems Consortium.
+    All rights reserved.
+    For info, please visit https://www.isc.org/software/dhcp/
+    Listening on LPF/eth0/08:9e:01:53:78:86
+    Sending on   LPF/eth0/08:9e:01:53:78:86
+    Sending on   Socket/fallback
+    DHCPRELEASE on eth0 to 172.16.0.1 port 67
+    Configuring interface eth0=eth0 (inet)
+    run-parts --verbose /etc/network/if-pre-up.d
+    run-parts: executing /etc/network/if-pre-up.d/ethtool
+    dhclient -1 -v -pf /run/dhclient.eth0.pid -lf /var/lib/dhcp/dhclient.eth0.leases eth0   
+    Internet Systems Consortium DHCP Client 4.2.4
+    Copyright 2004-2012 Internet Systems Consortium.
+    All rights reserved.
+    For info, please visit https://www.isc.org/software/dhcp/
+    Listening on LPF/eth0/08:9e:01:53:78:86
+    Sending on   LPF/eth0/08:9e:01:53:78:86
+    Sending on   Socket/fallback
+    DHCPDISCOVER on eth0 to 255.255.255.255 port 67 interval 2
+    DHCPREQUEST on eth0 to 255.255.255.255 port 67
+    DHCPOFFER from 172.16.0.1
+    DHCPACK from 172.16.0.1
+    bound to 172.16.0.126 -- renewal in 70452 seconds.
+    run-parts --verbose /etc/network/if-up.d
+    run-parts: executing /etc/network/if-up.d/ethtool
+    run-parts: executing /etc/network/if-up.d/mountnfs
+    run-parts: executing /etc/network/if-up.d/ntpdate
+    run-parts: executing /etc/network/if-up.d/openssh-server
+    run-parts: executing /etc/network/if-up.d/upstart
+
+Once an IP address has been assigned, connect to the switch via ssh on an open terminal.
+
 The default login is admin
 The default password is pica8
-Modify the Pica8 Mode via an interactive Script 
+
+## Modify the Pica8 Mode via an interactive Script 
 
 The easiest way to modify the PicOS mode (OVS or L2/L3) is to use the built-in interactive script that will modify the PicOS configuration file automatically. 
 You have to log as root user and use the command picos_boot
