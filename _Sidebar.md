@@ -9,3 +9,4 @@
 * Documents
     * [Installing Rocks6.2 cluster with Open vSwitch Roll](https://github.com/pragmagrid/pragma_ent/wiki/Installing-Rocks6.2-cluster-with-Open-vSwitch-Roll)
     * [perfSONAR installation and configuration](https://github.com/pragmagrid/pragma_ent/wiki/perfSONAR-installation-and-configration)
+    * [PicOS Installation, Configuration, and Testing](https://github.com/pragmagrid/pragma_ent/wiki/PicOS-Installation,-Configuration,-and-Testing)
