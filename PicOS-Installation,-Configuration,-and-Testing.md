@@ -97,8 +97,11 @@ Once the Switch has an IP address, you can access it via SSH. Here is an example
 Once an IP address has been assigned, connect to the switch via ssh on an open terminal.
 
 The default login is 
+
     admin
+
 The default password is 
+
     pica8
 
 ### Modify the Pica8 Mode via an interactive Script 
