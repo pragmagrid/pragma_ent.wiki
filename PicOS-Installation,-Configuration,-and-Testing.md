@@ -117,19 +117,17 @@ The switch will display the software menu as follows:
     Option 2, Open vSwitch (OVS), is an open source project ported to PicOS (refer to PicOS OVS Configuration Guide for details) when you choose option2, after a reboot PicOS will load Open vSwitch. 
     An alternative to reboot the switch is to reload the PicOS service.
  
-To restart the PicOS service, use the command service picos      
-    restart
-This configuration guide is describing the behavior of PicOS in L2/L3 Mode (Option 1). 
-In L2/L3 mode, the login session should look like the following: 
-Synchronizing configuration...OK.
-Pica8 PicOS Version 2.1
-Welcome to PicOS L2/L3 on XorPlus
-XorPlus>
+To restart the PicOS service, use the command 
 
+    service picos restart
+    This configuration guide is describing the behavior of PicOS in L2/L3 Mode (Option 1). 
+    In L2/L3 mode, the login session should look like the following: 
+    Synchronizing configuration...OK.
+    Pica8 PicOS Version 2.1
+    Welcome to PicOS L2/L3 on XorPlus
+    XorPlus>
 
-
-
-Picos Update
+### Picos Update
 PicOS may have to be updated to the latest version. To know what version of PicOS is installed, use the command version 
 
 It should begin as follows
