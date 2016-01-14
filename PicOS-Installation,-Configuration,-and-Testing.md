@@ -145,7 +145,9 @@ It should look as follows
     Hardware Model 			: P-3290
     Linux System Version/Revision	: 2.4.1/18064
 
-To update your PicOS version, use the command upgrade
+To update your PicOS version, use the command 
+
+    upgrade
 
 The output should look as follows:
 
