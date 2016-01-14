@@ -8,16 +8,19 @@ This walkthrough will describe the necessary steps towards installing, configuri
 ## Installation
 
 Initial configuration of the switch requires you to connect either a terminal or computer to the switch via the console port. Once connected, assign an IP address to the management port and establish an IP route to the gateway. Important things to know: 
-The console port provides serial access to the switch. 
-The Ethernet management port is used for out-of-band network management tasks. Before using a management port for the first time, an IP address must be assigned to that port. 
-Pica8 switches provide one or two Ethernet management ports for configuring the switch and managing the network out-of-band (see Figure 1). Only one port is required to manage the switch. 
+* The console port provides serial access to the switch. 
+* The Ethernet management port is used for out-of-band network management tasks. 
+* Before using a management port for the first time, an IP address must be assigned to that port. Pica8 switches provide one or two Ethernet management ports for configuring the switch and managing the network out-of-band (see Figure 1). Only one port is required to manage the switch. 
  
 Figure 1 The switch's Console and Management Ports 
-The Boot Process
+
+### The Boot Process
 Before receiving the switch’s boot information, verify that the switch is connected to the console port with the correct baud rate, data bits value, and stop bits value. 
+
     ● The baud rate is 115200. 
     ● The data bits value is 8. 
     ● The stop bits value is 1. 
+
 Below is a display of the boot-up output message: 
     
     U-Boot 1.3.0 (Mar 8 2011 - 16:39:03)
@@ -55,8 +58,8 @@ Once PicOS is installed, you will need to assign an IP address to connect to the
 ### Assign an IP address and Connect with SSH 
 
 The easiest way to configure an IP address to use the Linux shell commands. An alternative would be to log in the CLI via the command cli and assign an IP address through the CLI. 
-Once the Switch has an IP address, you can access it via SSH. 
-Here is an example with a DHCP server available:
+
+Once the Switch has an IP address, you can access it via SSH. Here is an example with a DHCP server available:
 
     admin@PicOS-OVS$sudo ifdown eth0 && sudo ifup -v eth0
     Internet Systems Consortium DHCP Client 4.2.4
