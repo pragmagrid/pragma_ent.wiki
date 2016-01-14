@@ -128,14 +128,16 @@ To restart the PicOS service, use the command
     XorPlus>
 
 ### Picos Update
-PicOS may have to be updated to the latest version. To know what version of PicOS is installed, use the command version 
+PicOS may have to be updated to the latest version. To know what version of PicOS is installed, use the command 
 
-It should begin as follows
+    version 
 
-root@picos-OVS$version
-====================
-Hardware Model 			: P-3290
-Linux System Version/Revision	: 2.4.1/18064
+It should look as follows
+
+    root@picos-OVS$version
+    ====================
+    Hardware Model 			: P-3290
+    Linux System Version/Revision	: 2.4.1/18064
 
 To update your PicOS version, use the command upgrade
 
