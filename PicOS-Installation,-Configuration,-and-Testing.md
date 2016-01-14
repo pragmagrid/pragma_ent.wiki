@@ -10,7 +10,8 @@ This walkthrough will describe the necessary steps towards installing, configuri
 Initial configuration of the switch requires you to connect either a terminal or computer to the switch via the console port. Once connected, assign an IP address to the management port and establish an IP route to the gateway. Important things to know: 
 * The console port provides serial access to the switch. 
 * The Ethernet management port is used for out-of-band network management tasks. 
-* Before using a management port for the first time, an IP address must be assigned to that port. Pica8 switches provide one or two Ethernet management ports for configuring the switch and managing the network out-of-band (see Figure 1). Only one port is required to manage the switch. 
+
+Before using a management port for the first time, an IP address must be assigned to that port. Pica8 switches provide one or two Ethernet management ports for configuring the switch and managing the network out-of-band (see Figure 1). Only one port is required to manage the switch. 
  
 Figure 1 The switch's Console and Management Ports 
 
@@ -95,8 +96,10 @@ Once the Switch has an IP address, you can access it via SSH. Here is an example
 
 Once an IP address has been assigned, connect to the switch via ssh on an open terminal.
 
-The default login is admin
-The default password is pica8
+The default login is 
+    admin
+The default password is 
+    pica8
 
 ### Modify the Pica8 Mode via an interactive Script 
 
