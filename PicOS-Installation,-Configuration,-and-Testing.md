@@ -140,17 +140,18 @@ To update your PicOS version, use the command upgrade
 
 The output should look as follows:
 
-root@XorPlus$upgrade
-USAGE
-Upgrade system with local new image
-SYNOPSIS
-upgrade image_name [no-md5-check]
-DESCRIPTION
-image_name - Image should be saved in /cftmp
-no-md5-check - Disable check of the image file for MD5 
-3) Test
+    root@XorPlus$upgrade
+    USAGE
+    Upgrade system with local new image
+    SYNOPSIS
+    upgrade image_name [no-md5-check]
+    DESCRIPTION
+    image_name - Image should be saved in /cftmp
+    no-md5-check - Disable check of the image file for MD5 
+
+## Test
 
 To ensure that PicOS has been installed correctly, run the following series of checks.
 
 
-4) Ideal state (image)
+## Ideal state (image)
