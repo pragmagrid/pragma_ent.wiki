@@ -5,7 +5,7 @@ PicOS is the interface between your local switch and the ENT network. Below is t
 
 This walkthrough will describe the necessary steps towards installing, configuring, and testing PicOS.
 
-# Installation
+## Installation
 
 Initial configuration of the switch requires you to connect either a terminal or computer to the switch via the console port. Once connected, assign an IP address to the management port and establish an IP route to the gateway. Important things to know: 
 The console port provides serial access to the switch. 
@@ -48,11 +48,11 @@ Below is a display of the boot-up output message:
     Capacity: 495.1 MB = 0.4 GB (1014048 x 512)
     Hit any key to stop autoboot: 5
 
-# Configuration
+## Configuration
 
 Once PicOS is installed, you will need to assign an IP address to connect to the switch and configure it for testing with the ENT. 
 
-## Assign an IP address and Connect with SSH 
+### Assign an IP address and Connect with SSH 
 
 The easiest way to configure an IP address to use the Linux shell commands. An alternative would be to log in the CLI via the command cli and assign an IP address through the CLI. 
 Once the Switch has an IP address, you can access it via SSH. 
@@ -95,24 +95,27 @@ Once an IP address has been assigned, connect to the switch via ssh on an open t
 The default login is admin
 The default password is pica8
 
-## Modify the Pica8 Mode via an interactive Script 
+### Modify the Pica8 Mode via an interactive Script 
 
 The easiest way to modify the PicOS mode (OVS or L2/L3) is to use the built-in interactive script that will modify the PicOS configuration file automatically. 
 You have to log as root user and use the command picos_boot
 The switch will display the software menu as follows: 
-XorPlus login: admin
-Password:
-admin@XorPlus#sudo picos_boot 
-Please configure the default system start-up options:
-(Press other key if no change)
-[1] PicOS L2/L3
-[2] PicOS Open vSwitch/OpenFlow
-[3] No start-up options * default
-Enter your choice (1,2,3):
-Option 1, PicOS L2/L3 is XorPlus. When you choose option1, after a reboot PicOS will load XorPlus.
-Option 2, Open vSwitch (OVS), is an open source project ported to PicOS (refer to PicOS OVS Configuration Guide for details) when you choose option2, after a reboot PicOS will load Open vSwitch. 
-An alternative to reboot the switch is to reload the PicOS service. 
-To restart the PicOS service, use the command service picos restart
+
+    XorPlus login: admin
+    Password:
+    admin@XorPlus#sudo picos_boot 
+    Please configure the default system start-up options:
+    (Press other key if no change)
+    [1] PicOS L2/L3
+    [2] PicOS Open vSwitch/OpenFlow
+    [3] No start-up options * default
+    Enter your choice (1,2,3):
+    Option 1, PicOS L2/L3 is XorPlus. When you choose option1, after a reboot PicOS will load XorPlus.
+    Option 2, Open vSwitch (OVS), is an open source project ported to PicOS (refer to PicOS OVS Configuration Guide for details) when you choose option2, after a reboot PicOS will load Open vSwitch. 
+    An alternative to reboot the switch is to reload the PicOS service.
+ 
+To restart the PicOS service, use the command service picos      
+    restart
 This configuration guide is describing the behavior of PicOS in L2/L3 Mode (Option 1). 
 In L2/L3 mode, the login session should look like the following: 
 Synchronizing configuration...OK.
