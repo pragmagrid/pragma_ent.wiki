@@ -19,6 +19,7 @@ Before receiving the switch’s boot information, verify that the switch is conn
     ● The data bits value is 8. 
     ● The stop bits value is 1. 
 Below is a display of the boot-up output message: 
+    
     U-Boot 1.3.0 (Mar 8 2011 - 16:39:03)
     CPU: 8541, Version: 1.1, (0x80720011)
     Core: E500, Version: 2.0, (0x80200020)
