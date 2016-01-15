@@ -7,7 +7,9 @@
 * [People](https://github.com/pragmagrid/pragma_ent/wiki/People)
 * [FAQ](https://github.com/pragmagrid/pragma_ent/wiki/FAQ)
 * Documents
+    * [PicOS Installation, Configuration, and Testing](https://github.com/pragmagrid/pragma_ent/wiki/PicOS-Installation,-Configuration,-and-Testing)
     * [Installing Rocks6.2 cluster with Open vSwitch Roll](https://github.com/pragmagrid/pragma_ent/wiki/Installing-Rocks6.2-cluster-with-Open-vSwitch-Roll)
     * [perfSONAR installation and configuration](https://github.com/pragmagrid/pragma_ent/wiki/perfSONAR-installation-and-configration)
 * Documentation v2 (Beta)
-    * [PicOS Installation, Configuration, and Testing](https://github.com/pragmagrid/pragma_ent/wiki/PicOS-Installation,-Configuration,-and-Testing)
+    * Application Developer Setup
+    * Infrastructure Developer Setup
