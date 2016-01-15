@@ -12,4 +12,4 @@
     * [perfSONAR installation and configuration](https://github.com/pragmagrid/pragma_ent/wiki/perfSONAR-installation-and-configration)
 * Documentation v2 (Beta) 
     * [Application Development]  (https://github.com/pragmagrid/pragma_ent/wiki/Application-Development)
-    * Infrastructure Development
+    * [Infrastructure Development] (https://github.com/pragmagrid/pragma_ent/wiki/Infrastructure-Development)
