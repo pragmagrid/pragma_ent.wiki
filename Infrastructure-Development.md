@@ -1,4 +1,4 @@
-Infrastructure Development on the PRAGMA Experimental Network Testbed (ENT) allows for testing and monitoring the use of netowrking resources by ENT users. Setting up your connection to the ENT involves installing software that will allow you to connect to the ENT and configuring it to edit and monitor its activities. 
+Infrastructure Development on the PRAGMA Experimental Network Testbed (ENT) allows for testing and monitoring the use of networking resources by ENT users. Setting up your connection to the ENT involves installing software that will allow you to connect to the ENT and configuring it to edit and monitor its activities. 
 
 The steps below will guide you through the installation, configuration, and testing of your connection to the ENT.
 
