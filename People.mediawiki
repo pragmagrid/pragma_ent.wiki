@@ -53,11 +53,11 @@ PRAGMA-ENT is led by Maurício Tsugawa (UF) and Kohei Ichikawa (NAIST) and invol
 |-
 |Yoshiyuki Kido || Osaka University || Japan
 |-
-|Luca Clementi || University of California San Diego || USA
+|Luca Clementi || University of California, San Diego || USA
 |-
-|Philip Papadopoulos || University of California San Diego || USA
+|Philip Papadopoulos || University of California, San Diego || USA
 |-
-|Andy Echenique || University of California San Diego || USA
+|Andy Echenique || University of California, San Diego || USA
 |-
 |Maurício Tsugawa || University of Florida || USA
 |-
