@@ -1,5 +1,7 @@
-Infrastructure Development involves the use of the PRAGMA Experimental Network Testbed (ENT) for testing and monitoring the use of cyberinfrastructure. 
+Infrastructure Development on the PRAGMA Experimental Network Testbed (ENT) allows for testing and monitoring the use of netowrking resources by ENT users. Setting up your connection to the ENT involves installing software that will allow you to connect to the ENT and configuring it to edit and monitor its activities. 
+
+The steps below will guide you through the installation, configuration, and testing of your connection to the ENT.
 
 # Pre-Setup
 
-Before you connect to the ENT, you will need to set your physical switch and connect it to the ENT network. 
+Before you connect to the ENT, you will need to set your physical switch and connect it to the ENT network. This includes the installation of PicOS and OVS on your local switch. You will also be required to use ROCKS to manage your local computing cluster. Finally, ENT uses perfSONAR to monitor network traffic.Have your switch and computing clusters ready for the installation and connection of these items. 
