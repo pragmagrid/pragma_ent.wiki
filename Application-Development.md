@@ -7,6 +7,3 @@ Once OpenFlow is running on your switch, you can configure your virtual machines
 
 
 IMAGE SHOWING CONNECTION BETWEEN PHYSICAL SWITCH AND VM
-
-
-Follow the following steps for the setup.
