@@ -57,6 +57,8 @@ PRAGMA-ENT is led by Maurício Tsugawa (UF) and Kohei Ichikawa (NAIST) and invol
 |-
 |Philip Papadopoulos || University of California San Diego || USA
 |-
+|Andy Echenique || University of California San Diego || USA
+|-
 |Maurício Tsugawa || University of Florida || USA
 |-
 |Peter Arzberger || National Science Foundation || USA
