@@ -4,4 +4,6 @@ The steps below will guide you through the installation, configuration, and test
 
 # Pre-Setup
 
-Before you connect to the ENT, you will need to set your physical switch and connect it to the ENT network. This includes the installation of PicOS and OVS on your local switch. You will also be required to use ROCKS to manage your local computing cluster. Finally, ENT uses perfSONAR to monitor network traffic.Have your switch and computing clusters ready for the installation and connection of these items. 
+Before you connect to the ENT, you will need to set up your physical switch and connect it to the ENT network. This includes installing PicOS and OVS on your local switch. You will also need to use ROCKS to manage your local computing cluster. Finally, the ENT uses perfSONAR to monitor network traffic. Have your switch and computing clusters ready for the installation and connection of these items before you start.
+
+IMAGE OF CLUSTER AND SWITCH
