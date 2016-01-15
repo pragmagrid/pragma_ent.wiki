@@ -1,1 +1,1 @@
-Infrastructure Development involves the use of the PRAGMA Experimental Network Testbed for 
+Infrastructure Development involves the use of the PRAGMA Experimental Network Testbed for testing and monitoring the use of cyberinfrastructure. 
