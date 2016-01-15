@@ -1,11 +1,9 @@
-# PicOS
-
 PicOS is the interface between your local switch and the ENT network. Below is the recommended installation and configuration process. The expanded documentation is located at
 	http://www.pica8.com/document/v2.3/html/picos-getting-started-and-upgraded-guide/#1640578
 
 This walkthrough will describe the necessary steps towards installing, configuring, and testing PicOS.
 
-## Installation
+# Installation
 
 Initial configuration of the switch requires you to connect either a terminal or computer to the switch via the console port. Once connected, assign an IP address to the management port and establish an IP route to the gateway. Important things to know: 
 * The console port provides serial access to the switch. 
@@ -52,7 +50,7 @@ Below is a display of the boot-up output message:
     Capacity: 495.1 MB = 0.4 GB (1014048 x 512)
     Hit any key to stop autoboot: 5
 
-## Configuration
+# Configuration
 
 Once PicOS is installed, you will need to assign an IP address to connect to the switch and configure it for testing with the ENT. 
 
@@ -160,9 +158,9 @@ The output should look as follows:
     image_name - Image should be saved in /cftmp
     no-md5-check - Disable check of the image file for MD5 
 
-## Test
+# Test
 
 To ensure that PicOS has been installed correctly, run the following series of checks.
 
 
-## Ideal state (image)
+# Ideal state (image)
