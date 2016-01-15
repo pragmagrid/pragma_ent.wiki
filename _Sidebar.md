@@ -11,5 +11,5 @@
     * [Installing Rocks6.2 cluster with Open vSwitch Roll](https://github.com/pragmagrid/pragma_ent/wiki/Installing-Rocks6.2-cluster-with-Open-vSwitch-Roll)
     * [perfSONAR installation and configuration](https://github.com/pragmagrid/pragma_ent/wiki/perfSONAR-installation-and-configration)
 * Documentation v2 (Beta)
-    * Application Developer Setup
-    * Infrastructure Developer Setup
+    * Application Development
+    * Infrastructure Development
