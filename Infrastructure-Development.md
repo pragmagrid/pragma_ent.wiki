@@ -11,5 +11,3 @@ Once your physical switch is operating, you will need to install ROCKS as a comp
 # Pre-Setup
 
 Before you connect to the ENT, you will need to set up your physical switch and connect it to the ENT network. This includes installing PicOS and OVS on your local switch. You will also need to use ROCKS to manage your local computing cluster. Finally, the ENT uses perfSONAR to monitor network traffic. Have your switch and computing clusters ready for the installation and connection of these items before you start.
-
-IMAGE OF CLUSTER AND SWITCH
