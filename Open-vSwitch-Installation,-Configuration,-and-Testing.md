@@ -30,12 +30,15 @@ Enter your choice (1,2,3):2 <- Select "2" for OVS mode
     ***code**
 
 ##Add bridges
+
     ovs-vsctl add-br br0 -- set bridge br0 datapath_type=pica8
 
 Set failsafe mode
+
     ovs-vsctl set-fail-mode br0 secure
 
 Set OpenFlow 1.0 as default
+
     ovs-vsctl set bridge br0 protocol=OpenFlow10
 
 
