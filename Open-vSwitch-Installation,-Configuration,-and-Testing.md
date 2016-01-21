@@ -5,6 +5,8 @@ This walkthrough will describe the necessary steps towards installing, configuri
 
 # Installation
 
+Install Controller
+
 #Configuration
 Connect Pica8 with Serial Console
 Login with default ID/Pass (admin/pica8)
