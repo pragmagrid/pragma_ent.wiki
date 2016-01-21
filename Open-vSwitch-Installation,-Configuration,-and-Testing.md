@@ -1,11 +1,13 @@
-Open vSwitch is the interface between your physical switch and the ENT network. Below is the recommended installation and configuration process. The expanded documentation is located at 
+Open vSwitch is the virtual switch connection between your physical switch and the ENT network. Below is the recommended installation and configuration process. The expanded documentation is located at 
 http://www.pica8.com/support/documentation
 
-This walkthrough will describe the necessary steps towards installing, configuring, and testing Open vSwitch.
+This walkthrough will describe the necessary steps towards installing, configuring, and testing Open vSwitch. In addition, it provides an introduction to installing and setting up your network controller.
 
 # Installation
+Open vSwitch is already installed into your Pica8 switch and only needs to be configured. 
 
-Install Controller
+If you are going to be using a network controller, you should that before you begin. The recommended controller is RYU. Download it via
+
 
 #Configuration
 Connect Pica8 with Serial Console
