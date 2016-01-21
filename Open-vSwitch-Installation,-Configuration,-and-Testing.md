@@ -11,21 +11,23 @@ Login with default ID/Pass (admin/pica8)
 Set a new password
 
 ##Change the root passwd
-$ sudo su -
-$ passwd
+    $ sudo su -
+    $ passwd
+
 (type new password for root user)
 
 ##Change the booting mode to OVS mode
-$ picos_boot
-Please configure the default system start-up options:
-(Press other key if no change)
-[1] PicOS L2/L3 * default
-[2] PicOS Open vSwitch/OpenFlow
-[3] No start-up options
+    $ picos_boot
+    Please configure the default system start-up options:
+    (Press other key if no change)
+    [1] PicOS L2/L3 * default
+    [2] PicOS Open vSwitch/OpenFlow
+    [3] No start-up options
+
 Enter your choice (1,2,3):2 <- Select "2" for OVS mode 
 
 ##Reset
-	***code**
+    ***code**
 
 ##Add bridges
     ovs-vsctl add-br br0 -- set bridge br0 datapath_type=pica8
