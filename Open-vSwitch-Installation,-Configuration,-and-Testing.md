@@ -4,3 +4,49 @@ http://www.pica8.com/support/documentation
 This walkthrough will describe the necessary steps towards installing, configuring, and testing Open vSwitch.
 
 # Installation
+
+#Configuration
+Connect Pica8 with Serial Console
+Login with default ID/Pass (admin/pica8)
+Set a new password
+
+##Change the root passwd
+$ sudo su -
+$ passwd
+(type new password for root user)
+
+##Change the booting mode to OVS mode
+$ picos_boot
+Please configure the default system start-up options:
+(Press other key if no change)
+[1] PicOS L2/L3 * default
+[2] PicOS Open vSwitch/OpenFlow
+[3] No start-up options
+Enter your choice (1,2,3):2 <- Select "2" for OVS mode 
+
+##Reset
+	***code**
+
+##add bridge
+ovs-vsctl add-br br0 -- set bridge br0 datapath_type=pica8
+
+Set failsafe mode
+		ovs-vsctl set-fail-mode br0 secure
+Set OpenFlow 1.0 as default
+		ovs-vsctl set bridge br0 protocol=OpenFlow10
+ovs-vsctl set-controller br0 tcp:xx.xx.xx.xx:xxxx
+
+Add ports (3)
+	
+ovs-vsctl add-port br0 ge-1/1/1-- set Interface ge-1/1/1type=pica8
+ovs-vsctl add-port br0 ge-1/1/2 -- set Interface ge-1/1/2 type=pica8
+ovs-vsctl add-port br0 ge-1/1/3 -- set Interface ge-1/1/3 type=pica8 
+
+RYU configuration (set any controller)
+
+Final Image
+	OVS confirmation
+
+Login Interface GUI
+
+Open vSwitch has an interactive online interface 
