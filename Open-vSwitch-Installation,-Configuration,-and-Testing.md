@@ -34,6 +34,7 @@ Enter your choice (1,2,3):2 <- Select "2" for OVS mode
 
 Set failsafe mode
     ovs-vsctl set-fail-mode br0 secure
+
 Set OpenFlow 1.0 as default
     ovs-vsctl set bridge br0 protocol=OpenFlow10
 
