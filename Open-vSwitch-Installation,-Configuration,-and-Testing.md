@@ -44,9 +44,13 @@ ovs-vsctl add-port br0 ge-1/1/3 -- set Interface ge-1/1/3 type=pica8
 
 RYU configuration (set any controller)
 
-Final Image
-	OVS confirmation
 
-Login Interface GUI
+#Testing
+Once Open vSwitch is installed and configured, you can 
+
+#Login Interface GUI
 
 Open vSwitch has an interactive online interface 
+
+Final Image
+	OVS confirmation
