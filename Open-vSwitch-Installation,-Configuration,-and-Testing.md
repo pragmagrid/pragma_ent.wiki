@@ -6,8 +6,9 @@ This walkthrough will describe the necessary steps towards installing, configuri
 # Installation
 Open vSwitch is already installed into your Pica8 switch and only needs to be configured. 
 
-If you are going to be using a network controller, you should that before you begin. The recommended controller is RYU. Download it via
-
+If you are going to be using a network controller, you should that before you begin. The recommended controller is RYU. Download it via the following shell commands
+    % git clone git://github.com/osrg/ryu.git
+    % cd ryu; python ./setup.py install 
 
 #Configuration
 Connect Pica8 with Serial Console
