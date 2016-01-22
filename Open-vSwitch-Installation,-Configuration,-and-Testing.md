@@ -44,17 +44,23 @@ You can now set a new password. Type the following commands to change the defaul
 ##Change the booting mode to OVS mode
 Your switch is first set up as a simple L2/L3 switch and must be set into OVS mode. SSH into the switch and type the following commands
 
-    $ picos_boot
+    picos_boot
+
+The output should look like this
+
     Please configure the default system start-up options:
     (Press other key if no change)
     [1] PicOS L2/L3 * default
     [2] PicOS Open vSwitch/OpenFlow
     [3] No start-up options
+    Enter your choice (1,2,3):
 
-Enter your choice (1,2,3):2 <- Select "2" for OVS mode 
+Type 2 and press enter to set Open vSwitch as the default
 
 ##Reset
-    ***code**
+You should now reset your switch to check that the configuration to OVS mode is correct. Type the following command
+
+    run request system reboot
 
 ##Add bridges
 
