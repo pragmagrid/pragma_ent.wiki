@@ -96,6 +96,6 @@ Your physical switch is now configured to receive commands from your controller.
 #Testing
 Once Open vSwitch is configured, you can use the online user interface to see the status of your switch. In a web browser, type the IP address of the port you are connected to the switch on. The interface should look as follows
 
-PICTURE
+PICTURE 2
 
 This user interface allows you to see what ports are open on your switch, if a controller is set and running, and even create and view flow tables. Explore the interface to see if some options will be helpful to you.
