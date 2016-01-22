@@ -17,8 +17,8 @@ To set your switch into OVS mode, you must first SSH into the switch. We recomme
 
 Additional connection requirements for the PRAGMA ENT are
 
-    * Changing fialsafe mode
-    * Setting OpenFlow 1.0 as default
+* Changing fialsafe mode
+* Setting OpenFlow 1.0 as default
     
 Login with default ID/Pass (admin/pica8)
 Set a new password
