@@ -13,7 +13,7 @@ If you are going to be using a network controller, you should that before you be
     cd ryu; python ./setup.py install 
 
 #Configuration
-To set your switch into OVS mode, you must first SSH into the switch. We recommend also changing the default password. Once you can SSH into your switch, you can create the default bridge 0 and set switch to OVS mode. 
+To configure your switch into OVS mode, you must first SSH into the switch. We recommend also changing the default password. Once you can SSH into your switch, you can create the default bridge 0 and set switch to OVS mode. 
 
 Additional connection requirements for the PRAGMA ENT are
 
