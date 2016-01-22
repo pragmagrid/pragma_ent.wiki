@@ -42,7 +42,9 @@ You can now set a new password. Type the following commands to change the defaul
     $ passwd
 
 ##Change the booting mode to OVS mode
-    $ picos_boot
+Your switch is first set up as a simple L2/L3 switch and must be set into OVS mode. SSH into the switch and type the following commands
+
+ $ picos_boot
     Please configure the default system start-up options:
     (Press other key if no change)
     [1] PicOS L2/L3 * default
