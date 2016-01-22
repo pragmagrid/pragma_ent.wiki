@@ -9,12 +9,16 @@ Open vSwitch is already installed into your Pica8 switch and only needs to be co
 
 If you are going to be using a network controller, you should that before you begin. The recommended controller is RYU. Download it via the following shell commands
 
-    % git clone git://github.com/osrg/ryu.git
-    % cd ryu; python ./setup.py install 
+    git clone git://github.com/osrg/ryu.git
+    cd ryu; python ./setup.py install 
 
 #Configuration
-Connect Pica8 with Serial Console
+To set your switch into OVS mode, you must first SSH into the switch. We recommend also changing the default password. Once you can SSH into your switch, you can create the default bridge 0 and set switch to OVS mode. 
 
+Additional connection requirements for the PRAGMA ENT are
+    Changing fialsafe mode
+    Setting OpenFlow 1.0 as default
+    
 Login with default ID/Pass (admin/pica8)
 Set a new password
 
