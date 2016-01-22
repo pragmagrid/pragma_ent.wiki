@@ -11,7 +11,9 @@ Initial configuration of the switch requires you to connect either a terminal or
 
 Before using a management port for the first time, an IP address must be assigned to that port. Pica8 switches provide one or two Ethernet management ports for configuring the switch and managing the network out-of-band (see Figure 1). Only one port is required to manage the switch. 
  
-Figure 1 The switch's Console and Management Ports 
+PICTURE 1 
+
+The switch's Console and Management Ports 
 
 ### The Boot Process
 Before receiving the switch’s boot information, verify that the switch is connected to the console port with the correct baud rate, data bits value, and stop bits value. 
