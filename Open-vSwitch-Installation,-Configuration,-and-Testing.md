@@ -41,8 +41,6 @@ You can now set a new password. Type the following commands to change the defaul
     $ sudo su -
     $ passwd
 
-(type new password for root user)
-
 ##Change the booting mode to OVS mode
     $ picos_boot
     Please configure the default system start-up options:
