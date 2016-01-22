@@ -19,11 +19,23 @@ Additional connection requirements for the PRAGMA ENT are
 
 * Changing fialsafe mode
 * Setting OpenFlow 1.0 as default
+* Create additional ports
     
-Login with default ID/Pass (admin/pica8)
-Set a new password
+The walkthrough below will guide you through these steps
 
 ##Change the root password
+The first step is to connect to your switch via SSH. Within a terminal, type
+
+    ssh 10.1.1.15
+
+The default ID is 
+    admin
+
+The default password is 
+
+    pica8
+
+You can now set a new password. Type the following commands to change the default
 
     $ sudo su -
     $ passwd
