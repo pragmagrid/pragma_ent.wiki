@@ -1,4 +1,4 @@
-Open vSwitch is the virtual connection between your physical switch and the ENT network. Below is the recommended installation and configuration process. The expanded documentation is located at: 
+Open vSwitch is the virtual connection between your physical switch and the ENT network. Below is the recommended installation and configuration process. The full documentation is located at: 
 
 http://www.pica8.com/support/documentation
 
