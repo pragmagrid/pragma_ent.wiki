@@ -163,6 +163,3 @@ The output should look as follows:
 # Test
 
 To ensure that PicOS has been installed correctly, run the following series of checks.
-
-
-# Ideal state (image)
