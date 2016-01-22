@@ -14,10 +14,12 @@ If you are going to be using a network controller, you should that before you be
 
 #Configuration
 Connect Pica8 with Serial Console
+
 Login with default ID/Pass (admin/pica8)
 Set a new password
 
-##Change the root passwd
+##Change the root password
+
     $ sudo su -
     $ passwd
 
