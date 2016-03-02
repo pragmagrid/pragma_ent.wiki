@@ -22,6 +22,7 @@ These commands will create Open vSwitch Roll, openvswitch-2.3.1-0.x86_64.disk1.i
 
 ### Installing Open vSwitch Roll
 Install the Open vSwitch Roll by the following commands.
+On a frontend:
 
     rocks add roll openvswitch-2.3.1-0.x86_64.disk1.iso
     rocks enable roll openvswitch
@@ -49,6 +50,13 @@ If the RPMs are not installed, run the following:
     cd /export/home/repositories/openvswitch/RPMS/x86_64
     rpm -ivh *.rpm
 
+On vm-containers: 
+    rocks run host vm-container "yum clean all; yum install openvswitch kmod-openvswitch openvswitch-command-plugins"
+
+Another option for vm-containers:
+    rocks run roll openvswitch > /share/apps/add-openswitch
+    rocks run host vm-container "bash /share/apps/add-openswitch"
+
 ### Updating Base Roll to support Open vSwitch Roll
 
 To support Open vSwitch Roll, Base Roll needs to be updated.
@@ -61,7 +69,14 @@ To support Open vSwitch Roll, Base Roll needs to be updated.
     make rpm
     yum update ../../RPMS/noarch/rocks-pylib-6.2-2.noarch.rpm
 
+To add this RPM on vm-containers:
+    cp ../../RPMS/noarch/rocks-pylib-6.2-2.noarch.rpm /export/rocks/install/contrib/6.2/x86_64/RPMS/
+    (cd /export/rocks/install; rocks create distro)
+    rocks run host vm-container "yum clean all; yum update rocks-pylib"
+
 ### Reinstalling worker nodes
+The above commands will add RPMs and the vm-containers do not need to be reinstalled.
+But if no VMs are running one can reinstall the nodes.
 Repeat the following command for each worker node.
 
     rocks set host boot vm-container-0-0 action=install
