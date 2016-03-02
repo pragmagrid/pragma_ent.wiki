@@ -51,9 +51,11 @@ If the RPMs are not installed, run the following:
     rpm -ivh *.rpm
 
 On vm-containers: 
+
     rocks run host vm-container "yum clean all; yum install openvswitch kmod-openvswitch openvswitch-command-plugins"
 
 Another option for vm-containers:
+
     rocks run roll openvswitch > /share/apps/add-openswitch
     rocks run host vm-container "bash /share/apps/add-openswitch"
 
@@ -70,6 +72,7 @@ To support Open vSwitch Roll, Base Roll needs to be updated.
     yum update ../../RPMS/noarch/rocks-pylib-6.2-2.noarch.rpm
 
 To add this RPM on vm-containers:
+
     cp ../../RPMS/noarch/rocks-pylib-6.2-2.noarch.rpm /export/rocks/install/contrib/6.2/x86_64/RPMS/
     (cd /export/rocks/install; rocks create distro)
     rocks run host vm-container "yum clean all; yum update rocks-pylib"
