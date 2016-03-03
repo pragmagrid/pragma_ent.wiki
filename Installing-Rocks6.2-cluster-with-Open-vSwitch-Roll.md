@@ -130,14 +130,35 @@ If the physical network devices have already appeared on the `rocks list host in
 
     rocks set host interface module <frontend> eth2 ovs-link
     rocks set host interface subnet <frontend> eth2 openflow
+    rocks set host interface options <frontend> eth2 options=nobridge
 
     rocks set host interface module vm-container-0-0 eth1 ovs-link
     rocks set host interface subnet vm-container-0-0 eth1 openflow
+    rocks set host interface options vm-container-0-0 eth1 options=nobridge
 
     rocks set host interface module vm-container-0-1 eth1 ovs-link
     rocks set host interface subnet vm-container-0-1 eth1 openflow
+    rocks set host interface options vm-container-0-1 eth1 options=nobridge
     ...
     (repeat for all vm-container nodes)
+
+If you also found peth2 and peth1 which are generated for KVM bridge, you need to remove them.
+DO NOT remove the interfaces of pethX actually used for KVM. Just remove the corresponding interface of pethX which you would like to add for the Open vSwtich. (In the above example, peth2 on frontend, peth1 on vm-containers)
+
+On frontend: (removing peth2)
+    rm /etc/sysconfig/network-scripts/ifcfg-peth2
+    vi /etc/udev/rules.d/70-persistent-net.rules
+    (Edit 70-persistent-net.rules and remove lines for peth2)
+    
+    reboot
+
+On vm-contaienrs: (removing peth1)
+    rm /etc/sysconfig/network-scripts/ifcfg-peth1
+    vi /etc/udev/rules.d/70-persistent-net.rules
+    (Edit 70-persistent-net.rules and remove lines for peth1)
+    
+    reboot
+
 
 ### Sync the config
 Confirm the network configuration.
