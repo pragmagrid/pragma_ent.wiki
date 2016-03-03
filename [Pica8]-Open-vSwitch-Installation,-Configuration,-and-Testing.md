@@ -4,7 +4,7 @@ http://www.pica8.com/support/documentation
 
 This walkthrough will describe the necessary steps towards installing, configuring, and testing Open vSwitch. In addition, it provides an introduction to setting up your network controller.
 
-# Installation
+# Installation (Optional)
 Open vSwitch is already installed into your Pica8 switch and only needs to be configured. 
 
 If you are going to be using a network controller, you can install that before you begin. The recommended controller is RYU. Download it via the following shell commands
@@ -87,7 +87,7 @@ Congratulations, your virtual switch is now ready for connection and testing wit
 ##Controller Setup (optional)
 If you are creating your own network controller or developing Software Defined Networking (SDN) tools, you may want to set up your own controller.
 
-Your physical switch must first be configured to receive commands from a remote switch. Define the location of the remote switch via this command. Substitute the xx.xx.xx.xx:xxx with the IP and bridge number of your remote connection. 
+Your physical switch must first be configured to receive commands from a remote controller. Define the location of the remote controller via this command. Substitute the xx.xx.xx.xx:xxx with the IP and TCP port number of your remote controller. 
 
     ovs-vsctl set-controller br0 tcp:xx.xx.xx.xx:xxxx
 
