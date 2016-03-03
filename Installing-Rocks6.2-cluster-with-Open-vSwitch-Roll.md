@@ -77,7 +77,7 @@ To add this RPM on vm-containers:
     (cd /export/rocks/install; rocks create distro)
     rocks run host vm-container "yum clean all; yum update rocks-pylib"
 
-### Reinstalling worker nodes
+### Reinstalling worker nodes (Optional)
 The above commands will add RPMs and the vm-containers do not need to be reinstalled.
 But if no VMs are running one can reinstall the nodes.
 Repeat the following command for each worker node.
