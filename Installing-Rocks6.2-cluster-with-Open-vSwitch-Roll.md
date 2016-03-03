@@ -116,8 +116,13 @@ Add bridge devices on the vm-container nodes.
 If the physical network device you want to add the host has not appeared yet on the `rocks list host interface`, run the following commands. `eth2` and `eth1` needs to be replaced the network devices you want to connect. In the example, eth2 is used on the frontend and eth1 is used for the other vm-container nodes.
 
     rocks add host interface <frontend> eth2 subnet=openflow module=ovs-link
+    rocks set host interface options <frontend> eth2 options=nobridge
+    
     rocks add host interface vm-container-0-0 eth1 subnet=openflow module=ovs-link
+    rocks set host interface options vm-container-0-0 eth1 options=nobridge
+    
     rocks add host interface vm-container-0-1 eth1 subnet=openflow module=ovs-link
+    rocks set host interface options vm-container-0-1 eth1 options=nobridge
     ...
     (repeat for all vm-container nodes)
 
