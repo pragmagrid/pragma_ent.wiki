@@ -146,6 +146,7 @@ If you also found peth2 and peth1 which are generated for KVM bridge, you need t
 DO NOT remove the interfaces of pethX actually used for KVM. Just remove the corresponding interface of pethX which you would like to add for the Open vSwtich. (In the above example, peth2 on frontend, peth1 on vm-containers)
 
 On frontend: (removing peth2)
+
     rm /etc/sysconfig/network-scripts/ifcfg-peth2
     vi /etc/udev/rules.d/70-persistent-net.rules
     (Edit 70-persistent-net.rules and remove lines for peth2)
@@ -153,6 +154,7 @@ On frontend: (removing peth2)
     reboot
 
 On vm-contaienrs: (removing peth1)
+
     rm /etc/sysconfig/network-scripts/ifcfg-peth1
     vi /etc/udev/rules.d/70-persistent-net.rules
     (Edit 70-persistent-net.rules and remove lines for peth1)
