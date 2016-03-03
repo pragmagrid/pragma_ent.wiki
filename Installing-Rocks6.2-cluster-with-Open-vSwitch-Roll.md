@@ -1,6 +1,6 @@
 ## Installation of Rocks with Open vSwitch Roll
 ### Environment
-Rocks cluster requires at least two network interfaces on the frontend node (one for private, the other for public) and one network interface on the other vm-container nodes (for private). But, we recommend you to have one more additional interface on each node (for OpenFlow data plane). The additional interface can be connected to a OpenFlow switch and bridge the connection to VMs through Open vSwitch.
+Rocks cluster requires at least two network interfaces on the frontend node (one for private, the other for public) and one network interface on the other vm-container nodes (for private). But, we recommend you to have one more additional interface on each node (for OpenFlow data plane). The additional interface can be connected to an OpenFlow switch and bridge the connection to VMs through Open vSwitch.
 ![Recommended environment for Rocks with ENT ](https://raw.githubusercontent.com/wiki/pragmagrid/pragma_ent/images/Rocks-ENT-env.png)
 
 ### Installing Rocks 6.2 cluster
@@ -50,7 +50,7 @@ If the RPMs are not installed, run the following:
     cd /export/home/repositories/openvswitch/RPMS/x86_64
     rpm -ivh *.rpm
 
-On vm-containers: 
+For vm-containers, run the following command on the frontend: 
 
     rocks run host vm-container "yum clean all; yum install openvswitch kmod-openvswitch openvswitch-command-plugins"
 
@@ -96,7 +96,7 @@ The address specified in the command will not be used. But, you should assign an
     rocks add network openflow subnet=192.168.0.0 netmask=255.255.255.0
 
 ### Add an Open vSwitch bridges
-Add an bridge device on frontend node. `<frontend>` needs to be replaced with your cluster name. `tcp:xxx.xxx.xxx.xxx:xxxx` needs to be replaced with your OpenFlow controller address and port.
+Add a bridge device on frontend node. `<frontend>` needs to be replaced with your cluster name. `tcp:xxx.xxx.xxx.xxx:xxxx` needs to be replaced with your OpenFlow controller address and port.
 
     rocks add host interface <frontend> br0 subnet=openflow module=ovs-bridge
     rocks set host interface options <frontend> br0 options='set-fail-mode $DEVICE secure -- set bridge $DEVICE protocol=OpenFlow10 -- set-controller $DEVICE tcp:xxx.xxx.xxx.xxx:xxxx'
@@ -113,7 +113,7 @@ Add bridge devices on the vm-container nodes.
 
 ### Add physical link connecting to the Open vSwitch
 
-If the physical network device you want to add the host has not appeared yet on the `rocks list host interface`, run the following commands. `eth2` and `eth1` needs to be replace the network devices you want to connect. In the example, eth2 is used on the frontend and eth1 is used for the other vm-container nodes.
+If the physical network device you want to add the host has not appeared yet on the `rocks list host interface`, run the following commands. `eth2` and `eth1` needs to be replaced the network devices you want to connect. In the example, eth2 is used on the frontend and eth1 is used for the other vm-container nodes.
 
     rocks add host interface <frontend> eth2 subnet=openflow module=ovs-link
     rocks add host interface vm-container-0-0 eth1 subnet=openflow module=ovs-link
