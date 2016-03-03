@@ -142,7 +142,7 @@ If the physical network devices have already appeared on the `rocks list host in
     ...
     (repeat for all vm-container nodes)
 
-If you also found peth2 and peth1 which are generated for KVM bridge, you need to remove them.
+If you also found peth2 and peth1 generated for KVM in the result of `ifconfig` command, you need to remove them.
 DO NOT remove the interfaces of pethX actually used for KVM. Just remove the corresponding interface of pethX which you would like to add for the Open vSwtich. (In the above example, peth2 on frontend, peth1 on vm-containers)
 
 On frontend: (removing peth2)
