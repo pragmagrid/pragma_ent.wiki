@@ -4,6 +4,15 @@ A standalone Linux server can join the ENT environment using Open vSwtich and GR
 ![Standalone environment for ENT ](https://raw.githubusercontent.com/wiki/pragmagrid/pragma_ent/images/Standalone-ENT-env.png)
 
 ### Installing Open vSwitch on CentOS 6.x
+Install pre-required packages:
+
+    # yum install gcc make python-devel openssl-devel kernel-devel graphviz \
+       kernel-debug-devel autoconf automake rpm-build redhat-rpm-config \
+       libtool
+
 Download Open vSwitch source code from [http://openvswitch.org/download/](http://openvswitch.org/download/). In this document, we use openvswitch-2.5.0.tar.gz.
 
 #### Build Open vSwitch
+
+    $ tar xvfz openvswitch-2.5.0.tar.gz
+    $ 
