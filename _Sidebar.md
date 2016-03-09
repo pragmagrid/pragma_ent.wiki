@@ -8,6 +8,7 @@
 * [FAQ](https://github.com/pragmagrid/pragma_ent/wiki/FAQ)
 * [Application Documentation]  (https://github.com/pragmagrid/pragma_ent/wiki/Application-Development)
 * [Infrastructure Documentation] (https://github.com/pragmagrid/pragma_ent/wiki/Infrastructure-Development)
-    * [Configuration of Pica8 switch](https://github.com/pragmagrid/pragma_ent/wiki/Configuration-of-Pica8-switch)
+    * [PicOS setup on Pica8](https://github.com/pragmagrid/pragma_ent/wiki/PicOS-Installation,-Configuration,-and-Testing)
+    * [Open vSwitch setup on Pica8](https://github.com/pragmagrid/pragma_ent/wiki/Open-vSwitch-Installation,-Configuration,-and-Testing-on-Pica8)
     * [Installing Rocks6.2 cluster with Open vSwitch Roll](https://github.com/pragmagrid/pragma_ent/wiki/Installing-Rocks6.2-cluster-with-Open-vSwitch-Roll)
     * [perfSONAR installation and configuration](https://github.com/pragmagrid/pragma_ent/wiki/perfSONAR-installation-and-configration)
