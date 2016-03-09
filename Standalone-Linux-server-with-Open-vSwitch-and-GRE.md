@@ -10,18 +10,18 @@ Install prerequisites:
        kernel-debug-devel autoconf automake rpm-build redhat-rpm-config \
        libtool
 
-Download Open vSwitch source code from [http://openvswitch.org/download/](http://openvswitch.org/download/). In this document, we use openvswitch-2.5.0.tar.gz.
+Download Open vSwitch source code from [http://openvswitch.org/download/](http://openvswitch.org/download/). In this document, we use openvswitch-2.3.2.tar.gz.
 
 #### Building Open vSwitch
-Basically, you can install open vSwitch by following the document "INSTALL.RHEL.md" in the openvswitch-2.5.0.tar.gz.
+Basically, you can install Open vSwitch by following the document "INSTALL.RHEL" in the openvswitch-2.x.x.tar.gz. The following document is just a simplified version. See INSTALL.RHEL for full documentation.
 
-If you do not have a directry, "${HOME}/rpmbuild/SOURCES", create the directry.
+If you do not have a directory, "${HOME}/rpmbuild/SOURCES", create the directory.
 
     $ mkdir -p ${HOME}/rpmbuild/SOURCES
 
 Run the following commands:
 
-    $ cp openvswitch-2.5.0.tar.gz ${HOME}/rpmbuild/SOURCES/
-    $ tar xvfz openvswitch-2.5.0.tar.gz
-    $ cd openvswitch-2.5.0
-    $ rpmbuild -bb rhel/openvswitch.spec
+    $ cp openvswitch-2.3.2.tar.gz ${HOME}/rpmbuild/SOURCES/
+    $ tar xvfz openvswitch-2.3.2.tar.gz
+    $ cd openvswitch-2.3.2
+    $ rpmbuild -bb --without check rhel/openvswitch.spec
