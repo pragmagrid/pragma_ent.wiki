@@ -1,4 +1,4 @@
-## Setup a standalone Linux server with Open vSwitch and GRE tunneling link
+## Setup a standalone Linux server with Open vSwitch
 ### Environment
 A standalone Linux server can join the ENT environment using Open vSwtich and GRE tunneling links. The standalone server needs at least one public network interface. VMs on this server should have two interfaces, one for management and the other for ENT data plane. The interfaces for ENT data plane can be connected ENT backbone through Open vSwitch and GRE links.
 ![Standalone environment for ENT ](https://raw.githubusercontent.com/wiki/pragmagrid/pragma_ent/images/Standalone-ENT-env.png)
@@ -6,7 +6,7 @@ A standalone Linux server can join the ENT environment using Open vSwtich and GR
 ### Installing Open vSwitch on CentOS 6.7
 Install prerequisites:
 
-    $ sudo yum install gcc make python-devel openssl-devel kernel-devel graphviz \
+    # yum install gcc make python-devel openssl-devel kernel-devel graphviz \
        kernel-debug-devel autoconf automake rpm-build redhat-rpm-config \
        libtool python-six
 
@@ -46,7 +46,36 @@ The above commands generate following RPM packages in ${HOME}/rpmbuild/RPMS/x86_
 
 Install Open vSwitch packages:
 
-    $ sudo rpm -ivh ${HOME}/rpmbuild/RPMS/x86_64/openvswitch-2.4.1-1.x86_64.rpm \
-       ${HOME}/rpmbuild/RPMS/x86_64/openvswitch-debuginfo-2.4.1-1.x86_64.rpm \
-       ${HOME}/rpmbuild/RPMS/x86_64/kmod-openvswitch-2.4.1-1.el6.x86_64.rpm
+    # cd /path/to/rpmbuild/RPMS/x86_64/
+    # rpm -ivh openvswitch-2.4.1-1.x86_64.rpm \
+       openvswitch-debuginfo-2.4.1-1.x86_64.rpm \
+       kmod-openvswitch-2.4.1-1.el6.x86_64.rpm
+
+Start Open vSwitch service:
+
+    # service openvswitch start
+
+***
+
+## Configuration of Open vSwitch Bridge
+### Add an Open vSwitch bridge
+Add a bridge device on the host. `tcp:xxx.xxx.xxx.xxx:xxxx` needs to be replaced with an OpenFlow controller address and port. (To connect to a controller in ENT, ask the ENT operators about the address and port)
+
+    # ovs-vsctl add-br br0
+    # ovs-vsctl set-fail-mode br0 secure
+    # ovs-vsctl set bridge br0 protocol=OpenFlow10
+    # ovs-vsctl set-controller br0 tcp:xxx.xxx.xxx.xxx:xxxx
+
+### Configuration of GRE links
+Open GRE protocol on firewall. Following commands just open firewall for GRE on your host. Your organization firewall may also block GRE protocol. Please make sure that your organization also opens the firewall for GRE.
+You might want to edit the configuration file for iptables and apply the following rules permanently.
+
+    # iptables -A INPUT -p gre -j ACCEPT
+    # iptables -A OUTPUT -p gre -j ACCEPT
+
+Add GRE links to the other sites. The following commands create GRE interfaces named gre-xxxx (where xxxx is site name). As for remote_ip addresses, ask the ENT operators.
+
+    # ovs-vsctl add-port br0 gre-naist -- set interface gre-naist type=gre options:remote_ip=xxx.xxx.xxx.xxx
+    # ovs-vsctl add-port br0 gre-ucsd -- set interface gre-ucsd type=gre options:remote_ip=xxx.xxx.xxx.xxx
+    ...
 
