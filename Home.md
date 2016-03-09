@@ -11,7 +11,7 @@ Figure 1. PRAGMA-ENT Data Plane. Hardware and software OpenFlow switches are con
 
 ## L2 Backbone
 
-PRAGMA-ENT Layer 2 (L2) backbone consists of open-flow enabled hardware switches in six institutions connected though high-speed research networks, as illustrated in Figure 2. VLANs (IEEE 802.1q) are appropriately mapped to feed direct L2 links to switches.
+PRAGMA-ENT Layer 2 (L2) backbone consists of open-flow enabled hardware switches in seven institutions connected through high-speed research networks, as illustrated in Figure 2. VLANs (IEEE 802.1q) are appropriately mapped to feed direct L2 links to switches.
 
 ![PRAGMA-ENT L2 Backbone](https://raw.githubusercontent.com/wiki/pragmagrid/pragma_ent/images/ent_l2_backbone.png)
 Figure 2. PRAGMA-ENT L2 Backbone. High-speed research networks (FLR, Internet2, JGN-X, TWAREN, and PacificWave) interconnects OpenFlow-enabled hardware switches in the USA (University of Florida and University of California San Diego), Japan (Nara Institute of Science and Technology, Osaka University, and National Institute of Advanced Industrial Science and Technology), and Taiwan (National Applied Research Laboratories).
