@@ -24,4 +24,17 @@ Run the following commands:
     $ cp openvswitch-2.3.2.tar.gz ${HOME}/rpmbuild/SOURCES/
     $ tar xvfz openvswitch-2.3.2.tar.gz
     $ cd openvswitch-2.3.2
-    $ rpmbuild -bb --without check rhel/openvswitch.spec
+    $ rpmbuild -bb rhel/openvswitch.spec
+    
+    $ cp rhel/openvswitch-kmod.files ${HOME}/rpmbuild/SOURCES/
+    $ rpmbuild -bb rhel/openvswitch-kmod-rhel6.spec
+
+The above commands create following RPM packages in ${HOME}/rpmbuild/RPMS/x86_64/.
+* openvswitch-2.3.2-1.x86_64.rpm
+* openvswitch-debuginfo-2.3.2-1.x86_64.rpm
+
+
+#### Installing Open vSwitch packages
+
+    # cd 
+    # rpm -ivh 
