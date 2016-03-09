@@ -1,3 +1,5 @@
+![PRAGMA-ENT](https://raw.githubusercontent.com/wiki/pragmagrid/pragma_ent/images/PRAGMA-ENT.png)
+
 ## Overview
 
 The PRAGMA-ENT expedition was established in October 2013 with the goal of constructing a breakable international software-defined network (SDN) testbed for use by [PRAGMA](http://www.pragma-grid.net/) researchers and collaborators. PRAGMA-ENT is breakable in the sense that it offers complete freedom for researchers to access network resources to develop, experiment, and evaluate new ideas without concerns of interfering with a production network. PRAGMA-ENT will provide the necessary networking support to the PRAGMA multi-cloud and user-defined trust envelopes.
@@ -43,5 +45,4 @@ PRAGMA-ENT has support from Internet2, National Institute of Information and Com
 * [Past Projects](https://github.com/pragmagrid/pragma_ent/wiki/Past-projects)
 * [FAQ](https://github.com/pragmagrid/pragma_ent/wiki/FAQ)
 * [People](https://github.com/pragmagrid/pragma_ent/wiki/People)
-
 
