@@ -39,13 +39,14 @@ Run the following commands:
     $ rpmbuild -bb rhel/openvswitch.spec
     $ rpmbuild -bb rhel/openvswitch-kmod-rhel6.spec
 
-The above commands create following RPM packages in ${HOME}/rpmbuild/RPMS/x86_64/.
-* openvswitch-2.4.1.x86_64.rpm
-* openvswitch-debuginfo-2.4.1.x86_64.rpm
-* 
+The above commands generate following RPM packages in ${HOME}/rpmbuild/RPMS/x86_64/.
+* openvswitch-2.4.1-1.x86_64.rpm
+* openvswitch-debuginfo-2.4.1-1.x86_64.rpm
+* kmod-openvswitch-2.4.1-1.el6.x86_64.rpm
 
 Install Open vSwitch packages:
 
-    $ sudo rpm -ivh ${HOME}/rpmbuild/RPMS/x86_64/openvswitch-2.4.1.x86_64.rpm \
-       ${HOME}/rpmbuild/RPMS/x86_64/openvswitch-debuginfo-2.4.1.x86_64.rpm \
-       ${HOME}/rpmbuild/RPMS/x86_64/
+    $ sudo rpm -ivh ${HOME}/rpmbuild/RPMS/x86_64/openvswitch-2.4.1-1.x86_64.rpm \
+       ${HOME}/rpmbuild/RPMS/x86_64/openvswitch-debuginfo-2.4.1-1.x86_64.rpm \
+       ${HOME}/rpmbuild/RPMS/x86_64/kmod-openvswitch-2.4.1-1.el6.x86_64.rpm
+
