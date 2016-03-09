@@ -79,3 +79,19 @@ Add GRE links to the other sites. The following commands create GRE interfaces n
     # ovs-vsctl add-port br0 gre-ucsd -- set interface gre-ucsd type=gre options:remote_ip=xxx.xxx.xxx.xxx
     ...
 
+***
+
+## Attach a VM to the Open vSwitch bridge
+Edit libvirt XML configuration of a target VM and add a new interface to be connected vSwitch. `vm-name` needs to be replaced your VM's name.
+
+    # virsh edit <vm-name>
+
+Then, add the following lines after the other interface configuration:
+
+    <interface type='bridge'>
+      <source bridge='br0'/>
+      <virtualport type='openvswitch' />
+      <model type='virtio'/>
+    </interface>
+
+Restart your VM and you will find a new interface connected to br0.
