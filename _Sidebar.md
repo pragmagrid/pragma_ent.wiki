@@ -3,7 +3,6 @@
 * [How to participate](https://github.com/pragmagrid/pragma_ent/wiki/How-to-participate)
 * Projects
     * [Current Projects](https://github.com/pragmagrid/pragma_ent/wiki/Current-Projects)
-    * [Past Projects](https://github.com/pragmagrid/pragma_ent/wiki/Past-Projects)
 * [People](https://github.com/pragmagrid/pragma_ent/wiki/People)
 * [Publications](https://github.com/pragmagrid/pragma_ent/wiki/Publications)
 * [Application Documentation]  (https://github.com/pragmagrid/pragma_ent/wiki/Application-Development)
