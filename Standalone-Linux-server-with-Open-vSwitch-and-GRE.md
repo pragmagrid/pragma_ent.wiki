@@ -6,7 +6,7 @@ A standalone Linux server can join the ENT environment using Open vSwtich and GR
 ### Installing Open vSwitch on CentOS 6.7
 Install prerequisites:
 
-    # yum install gcc make python-devel openssl-devel kernel-devel graphviz \
+    $ sudo yum install gcc make python-devel openssl-devel kernel-devel graphviz \
        kernel-debug-devel autoconf automake rpm-build redhat-rpm-config \
        libtool python-six
 
@@ -18,34 +18,34 @@ Download source code using git:
 
     $ git clone https://github.com/openvswitch/ovs.git
 
-In this document, we use source code of branch-2.4 as of March 8, 2016 (Commit hash: ad0099ef0554bea7df4006e71756020947c52c66).
+In this document, we use source code of branch-2.4 as of March 8, 2016 (Commit hash: 3b18b0d690fd8e9d6158ce241128277caf848f0d).
 
+    $ cd ovs
     $ git checkout branch-2.4
     $ ./boot.sh
     $ ./configure
     $ make dist
 
-Modify 
-Basically, you can install Open vSwitch by following the document "INSTALL.RHEL" in the openvswitch-2.x.x.tar.gz. The following document is just a simplified version. See INSTALL.RHEL for full documentation.
+Edit rhel/openvswitch.spec. Find the following line in rhel/openvswitch.spec, and remove --recheck option.
 
+    make check TESTSUITEFLAGS='--recheck'; then :;
+    ->
+    make check TESTSUITEFLAGS=''; then :;
 
 Run the following commands:
 
-    $ tar xvfz openvswitch-2.4.0.tar.gz
-    $ cd openvswitch-2.4.0
-    $ 
-    $ cp openvswitch-2.4.0.tar.gz ${HOME}/rpmbuild/SOURCES/
-    $ rpmbuild -bb rhel/openvswitch.spec
-    
+    $ cp openvswitch-2.4.1.tar.gz ${HOME}/rpmbuild/SOURCES/
     $ cp rhel/openvswitch-kmod.files ${HOME}/rpmbuild/SOURCES/
+    $ rpmbuild -bb rhel/openvswitch.spec
     $ rpmbuild -bb rhel/openvswitch-kmod-rhel6.spec
 
 The above commands create following RPM packages in ${HOME}/rpmbuild/RPMS/x86_64/.
-* openvswitch-2.3.2-1.x86_64.rpm
-* openvswitch-debuginfo-2.3.2-1.x86_64.rpm
+* openvswitch-2.4.1.x86_64.rpm
+* openvswitch-debuginfo-2.4.1.x86_64.rpm
+* 
 
+Install Open vSwitch packages:
 
-#### Installing Open vSwitch packages
-
-    # cd 
-    # rpm -ivh 
+    $ sudo rpm -ivh ${HOME}/rpmbuild/RPMS/x86_64/openvswitch-2.4.1.x86_64.rpm \
+       ${HOME}/rpmbuild/RPMS/x86_64/openvswitch-debuginfo-2.4.1.x86_64.rpm \
+       ${HOME}/rpmbuild/RPMS/x86_64/
