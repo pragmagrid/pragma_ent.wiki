@@ -6,7 +6,6 @@
     * [Past Projects](https://github.com/pragmagrid/pragma_ent/wiki/Past-Projects)
 * [People](https://github.com/pragmagrid/pragma_ent/wiki/People)
 * [Publications](https://github.com/pragmagrid/pragma_ent/wiki/Publications)
-* [FAQ](https://github.com/pragmagrid/pragma_ent/wiki/FAQ)
 * [Application Documentation]  (https://github.com/pragmagrid/pragma_ent/wiki/Application-Development)
 * [Infrastructure Documentation] (https://github.com/pragmagrid/pragma_ent/wiki/Infrastructure-Development)
     * [PicOS setup on Pica8](https://github.com/pragmagrid/pragma_ent/wiki/PicOS-Installation,-Configuration,-and-Testing)
