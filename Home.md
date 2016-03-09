@@ -42,7 +42,7 @@ PRAGMA-ENT has support from Internet2, National Institute of Information and Com
 
 * [How to participate](https://github.com/pragmagrid/pragma_ent/wiki/How-to-participate)
 * [Current Projects](https://github.com/pragmagrid/pragma_ent/wiki/Current-projects)
-* [Past Projects](https://github.com/pragmagrid/pragma_ent/wiki/Past-projects)
-* [FAQ](https://github.com/pragmagrid/pragma_ent/wiki/FAQ)
 * [People](https://github.com/pragmagrid/pragma_ent/wiki/People)
+* [Application Deployment](https://github.com/pragmagrid/pragma_ent/wiki/Application-Development)
+* [Infrastructure Deployment](https://github.com/pragmagrid/pragma_ent/wiki/Infrastructure-Development)
 
