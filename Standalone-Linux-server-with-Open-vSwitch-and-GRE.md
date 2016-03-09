@@ -8,11 +8,12 @@ Install prerequisites:
 
     # yum install gcc make python-devel openssl-devel kernel-devel graphviz \
        kernel-debug-devel autoconf automake rpm-build redhat-rpm-config \
-       libtool
+       libtool python-six
 
-Download Open vSwitch source code from [http://openvswitch.org/download/](http://openvswitch.org/download/). In this document, we use openvswitch-2.3.2.tar.gz.
+Download source code using git:
 
-#### Building Open vSwitch
+    $ git clone https://github.com/openvswitch/ovs.git
+
 Basically, you can install Open vSwitch by following the document "INSTALL.RHEL" in the openvswitch-2.x.x.tar.gz. The following document is just a simplified version. See INSTALL.RHEL for full documentation.
 
 If you do not have a directory, "${HOME}/rpmbuild/SOURCES", create the directory.
@@ -21,9 +22,10 @@ If you do not have a directory, "${HOME}/rpmbuild/SOURCES", create the directory
 
 Run the following commands:
 
-    $ cp openvswitch-2.3.2.tar.gz ${HOME}/rpmbuild/SOURCES/
-    $ tar xvfz openvswitch-2.3.2.tar.gz
-    $ cd openvswitch-2.3.2
+    $ tar xvfz openvswitch-2.4.0.tar.gz
+    $ cd openvswitch-2.4.0
+    $ 
+    $ cp openvswitch-2.4.0.tar.gz ${HOME}/rpmbuild/SOURCES/
     $ rpmbuild -bb rhel/openvswitch.spec
     
     $ cp rhel/openvswitch-kmod.files ${HOME}/rpmbuild/SOURCES/
