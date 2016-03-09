@@ -1,6 +1,11 @@
-## Infrastructure
+## PRAGMA-ENT paper
 * Kohei Ichikawa, Mauricio Tsugawa, Jason Haga, Hiroaki Yamanaka, Te-Lung Liu, Yoshiyuki Kido, Pongsakorn U-Chupala, Che Huang, Chawanat Nakasan, Jo-Yu Chang, Li-Chi Ku, Whey-Fone Tsai, Susumu Date, Shinji Shimojo, Philip Papadopoulos and Jose Fortes, “PRAGMA-ENT: Exposing SDN Concepts to Domain Scientists in the Pacific Rim,” PRAGMA Workshop on International Clouds for Data Science (PRAGMA-ICDS 2015), Oct. 2015. [(link)](http://arxiv.org/abs/1509.08420)
+
+## Other related papers
+### Infrastracture
+* Susumu Date, Hirotake Abe, Dashdavaa Khureltulga, Keichi Takahashi, Yoshuyuki Kido, Yasuhiro Watashiba, Pongsakorn U-Chupala, Kohei Ichikawa, Hiroaki Yamanaka, Eiji Kawai and Shinji Shimojo, “An Empirical Study of SDN-accelerated HPC Infrastructure for Scientific Research,” International Conference Research and Innovation (ICCCRI), Singapore, Oct. 2015. [(link)](http://dx.doi.org/10.1109/ICCCRI.2015.13)
 * Yoshio Tanaka, Naotaka Yamamoto, Ryousei Takano, Akihiko Ota, Philip Papadopoulos, Nadya Williams, Cindy Zheng, Weicheng Huang, Yi-Lun Pan, Chang-Hsing Wu, Hsi-En Yu, J.H. Steven Shiao, Kohei Ichikawa, Taiki Tada, Susumu Date, and Shinji Shimojo. Building secure and transparent inter-cloud infrastructure for scientific applications. In C. Catlett, W. Gentzsch, L. Grandinetti, G.R. Joubert, and J.L. Vazquez-Poletti, editors, Cloud Computing and Big Data, volume 23 of Advances in Parallel Computing, pages 35-52. IOS Press, October 2013. [(link)](http://ebooks.iospress.nl/publication/35313)
 
-## Applications
-*
+### Applications
+* Chawanat Nakasan, Kohei Ichikawa, Hajimu Iida, and Putchong Uthayopas, "A Simple Multipath Openflow Controller Using Topology-Based Algorithm for Multipath Tcp," In PRAGMA Workshop on International Clouds for Data Science (PRAGMA-ICDS 2015), October 2015. [(link)](http://arxiv.org/abs/1509.08388)
+* Che Huang, Chawanat Nakasan, Kohei Ichikawa, Hajimu Iida. "A multipath controller for accelerating GridFTP transfer over SDN," In 11th IEEE International Conference on eScience, pages 439-447, September 2015. [(link)](http://dx.doi.org/10.1109/eScience.2015.37)
