@@ -195,3 +195,39 @@ Please remember you need to shutdown the virtual cluster before running the foll
     rocks sync config hosted-vm-0-0-0
     rocks sync config hosted-vm-0-1-0
     ...
+
+## Setting ENT interfaces on Virtual cluster
+When the virtual cluster is up and running on the frontend execute the following commands.
+Substitute network name, subnet, netmask and the host IP with the values for your network.
+The interface name should be listed in /etc/udev/rules.d/70-persistent-net.rules 
+
+     rocks add  network vopenflow subnet=192.168.0.0 netmask=255.255.255.0
+     rocks add host interface localhost eth2 subnet=vopenflow ip=192.168.0.1 
+     rocks sync config
+     rocks sync host network localhost
+
+Now test that the interface can be pinged:
+
+     ifconfig -a
+     ping 192.168.0.1
+
+## Setting tap device on physical host 
+
+This is done for testing only:
+
+     ovs-vsctl add-port br0 tap0 -- set Interface tap0 type=internal
+     ifconfig tap0 192.168.0.2 netmask 255.255.255.0 up
+
+Verify that tap0 device is up:
+
+     ifconfig tap0
+
+Verify that can ping interface on the VM:
+
+     ping 192.168.0.1
+
+When done with testing can delete tap device:
+
+    ovs-vsctl del-port  br0 tap0 
+
+
