@@ -199,7 +199,9 @@ Please remember you need to shutdown the virtual cluster before running the foll
 ## Setting ENT interfaces on Virtual cluster
 When the virtual cluster is up and running on the frontend execute the following commands.
 Substitute network name, subnet, netmask and the host IP with the values for your network.
-The interface name should be listed in /etc/udev/rules.d/70-persistent-net.rules 
+The network name can be your choice, but subnet, netmask and the host IP must be coming from 
+ENT operators. 
+The interface name is available in /etc/udev/rules.d/70-persistent-net.rules 
 
      rocks add  network vopenflow subnet=192.168.0.0 netmask=255.255.255.0
      rocks add host interface localhost eth2 subnet=vopenflow ip=192.168.0.1 
@@ -229,5 +231,4 @@ Verify that can ping interface on the VM:
 When done with testing can delete tap device:
 
     ovs-vsctl del-port  br0 tap0 
-
 
