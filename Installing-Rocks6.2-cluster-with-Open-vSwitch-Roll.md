@@ -77,6 +77,19 @@ To add this RPM on vm-containers:
     (cd /export/rocks/install; rocks create distro)
     rocks run host vm-container "yum clean all; yum update rocks-pylib"
 
+### Updating KVM roll 
+
+Check what version of rocks-command-kvm is installed. If it is less than 6.2-3 then you will
+need to update this RPM. Please download from [rocks-command-kvm RPM](https://github.com/pragmagrid/pragma_ent/raw/master/updates/rocks-command-kvm-6.2-3.x86_64.rpm)
+
+The installation commands are:
+
+    cp rocks-command-kvm-6.2-3.x86_64.rpm  /export/rocks/install/contrib/
+    (cd /export/rocks/install/; rocks create distro)
+    yum list rocks-command-kvm
+    yum update rocks-command-kvm
+    rocks run host vm-container "yum update rocks-command-kvm"
+
 ### Reinstalling worker nodes (Optional)
 The above commands will add RPMs and the vm-containers do not need to be reinstalled.
 But if no VMs are running one can reinstall the nodes.
@@ -231,4 +244,3 @@ Verify that can ping interface on the VM:
 When done with testing can delete tap device:
 
     ovs-vsctl del-port  br0 tap0 
-
