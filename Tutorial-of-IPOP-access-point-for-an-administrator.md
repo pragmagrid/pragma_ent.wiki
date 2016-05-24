@@ -1,4 +1,6 @@
-This tutorial provides instructions for you to run an Access Point for PRAGMA-ENT. Before going through this tutorial, make sure that you check that your site does not already have an Access Point - please contact one of the coordinators (see below) to check if there is an Access Point already running, and to download credentials for your site.
+This tutorial provides instructions for you to run an [IPOP Access Point for PRAGMA-ENT](https://github.com/pragmagrid/pragma_ent/wiki/Extending-PRAGMA-ENT-for-End-Users-using-IPOP-Overlay-Networks). Before going through this tutorial, make sure that you check that your site does not already have an Access Point - please contact one of the coordinators (see below) to check if there is an Access Point already running, and to download credentials for your site.
+
+[If you are a user who would like to connect to an Access Point, please follow this tutorial instead](https://github.com/pragmagrid/pragma_ent/wiki/Tutorial-of-IPOP-access-point-for-a-user)
 
 1. Download the latest RPM package(ipop-0.1-1.x86_64.rpm) for access point from the link.
 
