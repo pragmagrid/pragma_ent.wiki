@@ -1,3 +1,5 @@
+This tutorial provides instructions for you to run an Access Point for PRAGMA-ENT. Before going through this tutorial, make sure that you check that your site does not already have an Access Point - please contact one of the coordinators (see below) to check if there is an Access Point already running, and to download credentials for your site.
+
 1. Download the latest RPM package(ipop-0.1-1.x86_64.rpm) for access point from the link.
 
  [IPOP RPM for CentOs]( https://github.com/pragmagrid/pragma_ent_priv/releases)
@@ -15,12 +17,12 @@
  sudo rpm -i ipop-0.1-1.x86_64.rpm
  ```
 
-1. Once the completion of the package isntallationk, IPOP is running with temporary credentials and host(config file is at `/etc/ipop.conf`). You need to contact one of the coordinator to get a new config file. 
+1. Once package installation is complete, IPOP will be running with temporary credentials and host information (stored in the config file is at `/etc/ipop.conf`). You need to contact one of the coordinators (email addresses below) to get a new configuration file so that your Access Point is up and running. 
 
  * Kyuho Jeong (kyuho.jeong@gmail.com)
  * Dr Kohei Ichikawa (ichikawa@is.naist.jp)
 
-1. After you retrieve the config file from the coordinator, place the `ipop.conf` file at `/etc/`. Then restart the IPOP service. 
+1. After you retrieve the configuration file from the coordinator, place the `ipop.conf` file at `/etc/`. Then restart the IPOP service. 
 
  ```
  sudo /etc/init.d/ipop-service restart
