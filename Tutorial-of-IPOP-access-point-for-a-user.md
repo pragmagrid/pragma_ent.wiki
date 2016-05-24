@@ -1,8 +1,12 @@
-1. Download the IPOP binary and controller file from the link.
+This tutorial guides users through the process of deploying IPOP on their computers to connect to a PRAGMA-ENT Access Point. In order to work, this tutorial assumes your PRAGMA-ENT site is currently running a [PRAGMA-ENT IPOP Access Point](https://github.com/pragmagrid/pragma_ent/wiki/Extending-PRAGMA-ENT-for-End-Users-using-IPOP-Overlay-Networks) - please contact one of the coordinators (below) to check if your site runs an Access Point.
+
+[If you would like to deploy an access point, please follow this tutorial](https://github.com/pragmagrid/pragma_ent/wiki/Tutorial-of-IPOP-access-point-for-an-administrator)
+
+1. Download the IPOP binary and controller file from the link below:
 
  [For CentOs user]( https://github.com/pragmagrid/pragma_ent_priv/releases)
 
- or you can use below command on your console. 
+ or you can use on of the commands below on your console:
  ```
  wget http://www.acis.ufl.edu/~xetron/pragma-ent/ipop-pragma-0.1-centos.zip # for CentOs
  wget http://www.acis.ufl.edu/~xetron/pragma-ent/ipop-pragma-0.1-ubuntu.zip # for Ubuntu
@@ -12,7 +16,7 @@
  sudo yum install python-argparse
  ```
 
-1. Contact one of the coordinator to get a config file. 
+1. Contact one of the coordinators by email to get a config file:
 
  * Kyuho Jeong (kyuho.jeong@gmail.com)
  * Dr Kohei Ichikawa (ichikawa@is.naist.jp)
