@@ -11,10 +11,13 @@ This tutorial provides instructions for you to run an [IPOP Access Point for PRA
  wget http://www.acis.ufl.edu/~xetron/pragma-ent/ipop-0.1-1.x86_64.rpm -O ipop-0.1-1.x86_64.rpm
  ```
 1. IPOP requires python-argparse package as a prerequisite. Install it if you don't have it. 
+
  ```
  sudo yum install python-argparse
  ```
+
 1. Install it on your CentOs 6.X.
+
  ```
  sudo rpm -i ipop-0.1-1.x86_64.rpm
  ```
