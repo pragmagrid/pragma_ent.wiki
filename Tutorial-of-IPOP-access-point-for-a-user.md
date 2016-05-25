@@ -4,7 +4,7 @@ This tutorial guides users through the process of deploying IPOP on their comput
 
 1. Download the IPOP binary and controller file from the link below:
 
- [For CentOs user]( https://github.com/pragmagrid/pragma_ent_priv/releases)
+ [For CentOs/Ubuntu user]( https://github.com/pragmagrid/pragma_ent_priv/releases)
 
  or you can use on of the commands below on your console:
  ```
