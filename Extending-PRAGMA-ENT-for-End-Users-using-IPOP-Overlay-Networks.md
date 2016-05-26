@@ -27,8 +27,7 @@ The software and configuration required to run IPOP are:
 * PRAGMA-ENT uses the address range of 10.101.0.0/16. 
 
 ### Coordinator Contact
-* Kyuho Jeong (kyuho.jeong@gmail.com)
-* Dr Kohei Ichikawa (ichikawa@is.naist.jp)
+
 
 
 ### Concise technical description
