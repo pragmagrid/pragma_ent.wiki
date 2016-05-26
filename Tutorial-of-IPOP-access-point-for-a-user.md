@@ -18,8 +18,6 @@ This tutorial guides users through the process of deploying IPOP on their comput
 
 1. Contact one of the coordinators by email to get a config file:
 
- * Kyuho Jeong (kyuho.jeong@gmail.com)
- * Dr Kohei Ichikawa (ichikawa@is.naist.jp)
 
 1. Run ipop-tincan 
  ```
