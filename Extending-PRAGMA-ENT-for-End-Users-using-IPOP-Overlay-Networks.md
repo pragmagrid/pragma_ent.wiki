@@ -1,4 +1,4 @@
-PRAGMA-ENT (Pacific Rim Appliance and Grid Middleware Assembly - Experimental Network Testbed) is a testbed for research on SDN (Software Defined Network) that is distributed across multiple PRAGMA institutions. 
+PRAGMA-ENT (Pacific Rim Application and Grid Middleware Assembly - Experimental Network Testbed) is a testbed for research on SDN (Software Defined Network) that is distributed across multiple PRAGMA institutions. 
 
 PRAGMA-ENT nodes are accessible to clusters/servers connected to the testbed to conduct experiments. However, in many scenarios, it is important to extend the testbed beyond the resources dedicated to PRAGMA-ENT. For instance, it is desirable to provide users with access to the testbed from their own computers, regardless from where they are located, to perform tasks such as the setup and monitoring of experiments. 
 
@@ -14,9 +14,9 @@ A user can run IPOP tap device standalone; she can also bind it to any virtual b
 
 ### Requirements
 
-First, a site administrator needs to run an Access Point for the PRAGMA-ENT site. Please email one of the coordinators below to check if your site has an Access Point already running, or if you wish to run an Access Point for your site.
+First, a site administrator needs to run an Access Point for the PRAGMA-ENT site. Please email one of the coordinators below to check if your site has an Access Point already running, or if you wish to run an Access Point for your site. [Please follow this link for a tutorial for site administrators](https://github.com/pragmagrid/pragma_ent/wiki/Tutorial-of-IPOP-access-point-for-an-administrator)
 
-Once an Access Point is up and running, users can download IPOP, request authentication credentials from one of the coordinators, and run IPOP on their own computers to join PRAGMA-ENT.
+Once an Access Point is up and running, users can download IPOP, request authentication credentials from one of the coordinators, and run IPOP on their own computers to join PRAGMA-ENT. [Please follow this link for a tutorial for users](https://github.com/pragmagrid/pragma_ent/wiki/Tutorial-of-IPOP-access-point-for-a-user)
 
 The software and configuration required to run IPOP are:
 
