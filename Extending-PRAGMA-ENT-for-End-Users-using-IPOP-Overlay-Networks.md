@@ -37,7 +37,7 @@ When you try contact, make sure to cc Dr Ichikawa.
 ### Currently deployed IPOP access point
 
 | Organization | Location | IP Subnet |
-| ------------- | ------------- | -- |
+| --- | --- | --- |
 | University of Florida  | Gainesville, Florida, USA  |TBA|
 | Nara Institute of Science and Technology(NIST) | Nara, Japan  |TBA|
 
