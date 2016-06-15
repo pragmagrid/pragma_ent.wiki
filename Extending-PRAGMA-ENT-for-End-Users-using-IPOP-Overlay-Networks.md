@@ -28,6 +28,8 @@ The software and configuration required to run IPOP are:
 
 ### Coordinator Contact
 
+When you try contact, make sure to cc Dr Ichikawa.
+
 * Kyuho Jeong (![](http://www.acis.ufl.edu/~xetron/image/kyuhojeongmail.resized.2.png))
 
 * Dr Kohei Ichikawa (![](http://www.acis.ufl.edu/~xetron/image/ichikawamail.resized.png))
