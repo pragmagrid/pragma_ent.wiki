@@ -39,6 +39,7 @@ When you try contact, make sure to cc Dr Ichikawa.
 | Organization | Location |
 | ------------- | ------------- |
 | University of Florida  | Gainesville, Florida, USA  |
+| NARA Institute of Science and Technology(NIST) | Nara, Japan  |
 
 
 
