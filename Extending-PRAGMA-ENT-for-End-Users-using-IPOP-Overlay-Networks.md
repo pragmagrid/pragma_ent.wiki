@@ -31,7 +31,7 @@ The software and configuration required to run IPOP are:
 ![](![](http://www.acis.ufl.edu/~xetron/image/kyuhojeongmail.resized.png))
 
 
-![](http://www.acis.ufl.edu/~xetron/image/kyuhojeongmail.resized.png)
+![](http://www.acis.ufl.edu/~xetron/image/kyuhojeongmail.resized.2.png)
 
 ### Concise technical description
 
