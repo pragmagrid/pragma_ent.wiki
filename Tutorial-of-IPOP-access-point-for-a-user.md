@@ -18,6 +18,12 @@ This tutorial guides users through the process of deploying IPOP on their comput
 
 1. Contact one of the coordinators by email to get a config file:
 
+ When you try contact, make sure to cc Dr Ichikawa.
+
+ * Kyuho Jeong (![](http://www.acis.ufl.edu/~xetron/image/kyuhojeongmail.resized.2.png))
+
+ * Dr Kohei Ichikawa (![](http://www.acis.ufl.edu/~xetron/image/ichikawamail.resized.png))
+
 
 1. Run ipop-tincan 
  ```
