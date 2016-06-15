@@ -30,7 +30,7 @@ The software and configuration required to run IPOP are:
 
 *Kyuho Jeong 
 
- ![](http://www.acis.ufl.edu/~xetron/image/kyuhojeongmail.resized.2.png)
+ (![](http://www.acis.ufl.edu/~xetron/image/kyuhojeongmail.resized.2.png))
 
 *Dr Kohei Ichikawa (![](http://www.acis.ufl.edu/~xetron/image/ichikawamail.resized.png))
 
