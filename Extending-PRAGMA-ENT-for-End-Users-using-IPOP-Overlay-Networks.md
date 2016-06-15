@@ -28,7 +28,7 @@ The software and configuration required to run IPOP are:
 
 ### Coordinator Contact
 
-![](http://www.acis.ufl.edu/~xetron/image/kyuhojeongmail.png)
+![](http://www.acis.ufl.edu/~xetron/image/kyuhojeongmail.resized.png)
 
 ### Concise technical description
 
