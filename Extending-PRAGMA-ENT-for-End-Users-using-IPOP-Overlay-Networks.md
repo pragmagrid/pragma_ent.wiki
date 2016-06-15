@@ -36,10 +36,10 @@ When you try contact, make sure to cc Dr Ichikawa.
 
 ### Currently deployed IPOP access point
 
-| First Header  | Second Header |
+| Organization | Location |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| University of Florida  | Gainesville, Florida, USA  |
+
 
 
 ### Concise technical description
