@@ -1,6 +1,6 @@
 ## Installation of Rocks with Open vSwitch Roll
 ### Environment
-Rocks cluster requires at least two network interfaces on the frontend node (one for private, the other for public) and one network interface on the other vm-container nodes (for private). But, we recommend you to have one more additional interface on each node (for OpenFlow data plane). The additional interface can be connected to an OpenFlow switch and bridge the connection to VMs through Open vSwitch.
+For Rocks cluster configuration, there is a requirement that a fronted node has public and private interfaces and each vm-container node has a private interface. Additional interfaces can be configured for additional networks. We recommend you to have a separate interface on each node for OpenFlow data plane. This additional interface can be connected to an OpenFlow switch and bridge the connection to VMs through Open vSwitch.
 ![Recommended environment for Rocks with ENT ](https://raw.githubusercontent.com/wiki/pragmagrid/pragma_ent/images/Rocks-ENT-env.png)
 
 ### Installing Rocks 6.2 cluster
