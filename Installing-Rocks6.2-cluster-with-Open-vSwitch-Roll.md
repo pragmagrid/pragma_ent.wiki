@@ -56,7 +56,7 @@ If the RPMs are not installed, run the following:
     cd /export/home/repositories/openvswitch/RPMS/x86_64
     rpm -ivh *.rpm
 
-IF your cluster has vm-container nodes, need to run the following command on the frontend: 
+If your cluster has vm-container nodes, need to run the following command on the frontend: 
 
     rocks run host vm-container "yum clean all; yum install openvswitch kmod-openvswitch openvswitch-command-plugins"
 
@@ -119,12 +119,10 @@ The address specified in the command will not be used. But, you should assign an
     rocks add network openflow subnet=192.168.0.0 netmask=255.255.255.0
 
 ### Add an Open vSwitch bridges
-Add a bridge device on frontend node. `YOUR-HOST` needs to be replaced with your cluster name.
-To find your cluster name execute 
+Add a bridge device on frontend node. In the commands below `YOUR-HOST` needs to be replaced with your cluster name
+`tcp:xxx.xxx.xxx.xxx:xxxx` needs to be replaced with your OpenFlow controller address and port (controller address and port must be coming from ENT operators). To find your cluster name execute 
 
     hostname -s
-
-`tcp:xxx.xxx.xxx.xxx:xxxx` needs to be replaced with your OpenFlow controller address and port (controller address and port must be coming from ENT operators). 
 
     rocks add host interface YOUR-HOST br0 subnet=openflow module=ovs-bridge
     rocks set host interface options YOUR-HOST br0 options='set-fail-mode $DEVICE secure -- set bridge $DEVICE protocol=OpenFlow10 -- set-controller $DEVICE tcp:xxx.xxx.xxx.xxx:xxxx'
@@ -138,8 +136,8 @@ Add bridge devices on the vm-container nodes (repeat for all vm-container nodes)
 
 If the physical network device you want to add the host has not appeared yet on the `rocks list host interface`, run the following commands. `eth2` and `eth1` needs to be replaced the network devices you want to connect. In the example, eth2 is used on the frontend and eth1 is used for the other vm-container nodes.
 
-    rocks add host interface <frontend> eth2 subnet=openflow module=ovs-link
-    rocks set host interface options <frontend> eth2 options=nobridge
+    rocks add host interface YOUR-HOST eth2 subnet=openflow module=ovs-link
+    rocks set host interface options YOUR-HOST eth2 options=nobridge
     
     rocks add host interface vm-container-0-0 eth1 subnet=openflow module=ovs-link
     rocks set host interface options vm-container-0-0 eth1 options=nobridge
@@ -151,9 +149,9 @@ If the physical network device you want to add the host has not appeared yet on 
 
 If the physical network devices have already appeared on the `rocks list host interface`, run the following commands.
 
-    rocks set host interface module <frontend> eth2 ovs-link
-    rocks set host interface subnet <frontend> eth2 openflow
-    rocks set host interface options <frontend> eth2 options=nobridge
+    rocks set host interface module YOUR-HOST eth2 ovs-link
+    rocks set host interface subnet YOUR-HOST eth2 openflow
+    rocks set host interface options YOUR-HOST eth2 options=nobridge
 
     rocks set host interface module vm-container-0-0 eth1 ovs-link
     rocks set host interface subnet vm-container-0-0 eth1 openflow
@@ -188,11 +186,11 @@ On vm-contaienrs: (removing peth1)
 ### Sync the config
 Confirm the network configuration.
 
-    rocks report host interface <frontend>
+    rocks report host interface YOUR-HOST
 
 Then, run the sync command.
 
-    rocks sync host network <frontend>
+    rocks sync host network YOUR-HOST
 
 Repeat for the vm-containers.
 
@@ -207,20 +205,34 @@ Repeat for the vm-containers.
 
 ## Configuration for Virtual Cluster
 If you would like to your virtual cluster to join the OpenFlow network, run these commands. These commands add another network interface to the VMs. We recommend to leave default public and private network as it is.
-Please remember you need to shutdown the virtual cluster before running the following commands.
+Please remember you need to shutdown the virtual cluster nodes before running the following commands. Verify that
+the virtual hosts are down by running this command (the output should list "nostate" for STATUS):
+
+    rocks list host vm status=1
+
+Add interfaces to all the virtual cluster nodes.
+For a  virtual frontend (named frontend-0-0-0):
 
     rocks add host interface frontend-0-0-0 ovs subnet=openflow mac=`rocks report vm nextmac`
-    rocks add host interface hosted-vm-0-0-0 ovs subnet=openflow mac=`rocks report vm nextmac`
-    rocks add host interface hosted-vm-0-1-0 ovs subnet=openflow mac=`rocks report vm nextmac`
-    ...
-
     rocks sync config frontend-0-0-0
+
+For virtual compute nodes (named hosted-vm-0-0-0 and hosted-vm-0-1-0):
+
+    rocks add host interface hosted-vm-0-0-0 ovs subnet=openflow mac=`rocks report vm nextmac`
     rocks sync config hosted-vm-0-0-0
+
+    rocks add host interface hosted-vm-0-1-0 ovs subnet=openflow mac=`rocks report vm nextmac`
     rocks sync config hosted-vm-0-1-0
     ...
 
+repeat for all virtual compute nodes.
+
 ## Setting ENT interfaces on Virtual cluster
-When the virtual cluster is up and running on the frontend execute the following commands.
+Start up virtual frontend (substitute your fronted name):
+    
+    rocks start host vm frontend-0-0-0 
+
+When the virtual cluster is up and running, ssh  on the  virtual frontend execute the following commands.
 Substitute network name, subnet, netmask and the host IP with the values for your network.
 The network name can be your choice, but subnet, netmask and the host IP must be coming from 
 ENT operators. 
