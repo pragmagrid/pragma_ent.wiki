@@ -16,6 +16,7 @@ Login the physical frontend of Rocks6.2 cluster as a root, and follow the follow
     cd /export/home/repositories
     git clone https://github.com/rocksclusters/openvswitch.git
     cd openvswitch 
+    ./bootstrap.sh
     make roll
 
 These commands will create Open vSwitch Roll, openvswitch-2.3.1-0.x86_64.disk1.iso.
