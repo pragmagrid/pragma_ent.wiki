@@ -19,13 +19,13 @@ Login the physical frontend of Rocks6.2 cluster as a root, and follow the follow
     ./bootstrap.sh
     make roll
 
-These commands will create Open vSwitch Roll, openvswitch-2.3.1-0.x86_64.disk1.iso.
+These commands will create Open vSwitch Roll, openvswitch-2.4.1-0.x86_64.disk1.iso.
 
 ### Installing Open vSwitch Roll
 Install the Open vSwitch Roll by the following commands.
 On a frontend:
 
-    rocks add roll openvswitch-2.3.1-0.x86_64.disk1.iso
+    rocks add roll openvswitch-2.4.1-0.x86_64.disk1.iso
     rocks enable roll openvswitch
     cd /export/rocks/install
     rocks create distro
@@ -41,10 +41,10 @@ If the output of the above command is fine, run the following command.
 Check if the RPMs are installed properly.
 
     # rpm -qa | grep openvswitch
-    openvswitch-2.3.1-1.x86_64
-    kmod-openvswitch-2.3.1-1.el6.x86_64
-    roll-openvswitch-usersguide-2.3.1-0.x86_64
-    openvswitch-command-plugins-1-3.x86_64
+    openvswitch-2.4.1-1.x86_64
+    kmod-openvswitch-2.4.1-1.el6.x86_64
+    roll-openvswitch-usersguide-2.4.1-0.x86_64
+    openvswitch-command-plugins-1-4.x86_64
 
 If the RPMs are not installed, run the following:
 
