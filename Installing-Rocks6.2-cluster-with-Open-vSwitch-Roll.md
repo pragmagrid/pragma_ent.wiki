@@ -100,13 +100,13 @@ To install on vm-containers:
 
     rocks run host vm-container "yum update rocks-command-kvm"
 
-### Reinstalling worker nodes (Optional)
+### Reinstalling vm-container nodes (optional)
 The above commands will add RPMs and the vm-containers do not need to be reinstalled.
-But if no VMs are running one can reinstall the nodes.
+But if no VMs are running one can reinstall the vm-container nodes.
 Repeat the following command for each worker node.
 
-    rocks set host boot vm-container-0-0 action=install
-    ssh vm-container-0-0 "shutdown -r now" 
+    rocks set host boot vm-container action=install
+    rocks run host vm-container reboot 
 
 ***
 
