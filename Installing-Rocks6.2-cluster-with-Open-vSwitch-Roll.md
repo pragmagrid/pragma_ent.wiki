@@ -27,35 +27,40 @@ On a frontend:
 
     rocks add roll openvswitch-2.4.1-0.x86_64.disk1.iso
     rocks enable roll openvswitch
-    cd /export/rocks/install
-    rocks create distro
+    (cd /export/rocks/install; rocks create distro)
 
-Confirm the output of the following command.
+It will take a few minutes to create Rocks repository with the roll added, after the command
+finishes you can run a test command to verify what will be done for roll installation: 
 
-    rocks run roll openvswitch
+    rocks run roll openvswitch > /tmp/add-openvswitch-roll
 
-If the output of the above command is fine, run the following command.
+Examine the resulting file /tmp/add-openvswitch-roll, it contains command that will
+be executed when adding the roll. If the file contains no errors or warnings,
+run the following command:
 
     rocks run roll openvswitch | sh
 
 Check if the RPMs are installed properly.
 
     # rpm -qa | grep openvswitch
-    openvswitch-2.4.1-1.x86_64
-    kmod-openvswitch-2.4.1-1.el6.x86_64
-    roll-openvswitch-usersguide-2.4.1-0.x86_64
+
+The output should contain the following 
+
     openvswitch-command-plugins-1-4.x86_64
+    roll-openvswitch-usersguide-2.4.1-0.x86_64
+    kmod-openvswitch-2.4.1-1.el6.x86_64
+    openvswitch-2.4.1-1.x86_64
 
 If the RPMs are not installed, run the following:
 
     cd /export/home/repositories/openvswitch/RPMS/x86_64
     rpm -ivh *.rpm
 
-For vm-containers, run the following command on the frontend: 
+IF your cluster has vm-container nodes, need to run the following command on the frontend: 
 
     rocks run host vm-container "yum clean all; yum install openvswitch kmod-openvswitch openvswitch-command-plugins"
 
-Another option for vm-containers:
+    or, alternatively, execute these commands:
 
     rocks run roll openvswitch > /share/apps/add-openswitch
     rocks run host vm-container "bash /share/apps/add-openswitch"
