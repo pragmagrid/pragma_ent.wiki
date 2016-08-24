@@ -88,12 +88,16 @@ To add this RPM on vm-containers:
 Check what version of rocks-command-kvm is installed. If it is less than 6.2-3 then you will
 need to update this RPM. Please download from [rocks-command-kvm RPM](https://github.com/pragmagrid/pragma_ent/raw/master/updates/rocks-command-kvm-6.2-3.x86_64.rpm)
 
-The installation commands are:
+The installation commands for frontend are:
 
-    cp rocks-command-kvm-6.2-3.x86_64.rpm  /export/rocks/install/contrib/
-    (cd /export/rocks/install/; rocks create distro)
+    cp rocks-command-kvm-6.2-3.x86_64.rpm  /export/rocks/install/contrib/6.2/x86_64/RPMS/
+    (cd /export/rocks/install/; rocks create distort)
+    yum clean all
     yum list rocks-command-kvm
     yum update rocks-command-kvm
+
+To install on vm-containers:
+
     rocks run host vm-container "yum update rocks-command-kvm"
 
 ### Reinstalling worker nodes (Optional)
