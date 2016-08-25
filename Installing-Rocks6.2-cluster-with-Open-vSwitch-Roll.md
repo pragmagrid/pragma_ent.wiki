@@ -103,7 +103,7 @@ To install on vm-containers:
 ### Reinstalling vm-container nodes (optional)
 The above commands will add RPMs and the vm-containers do not need to be reinstalled.
 But if no VMs are running one can reinstall the vm-container nodes.
-Repeat the following command for each worker node.
+Repeat the following command for each vm-container node.
 
     rocks set host boot vm-container action=install
     rocks run host vm-container reboot 
