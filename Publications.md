@@ -1,5 +1,5 @@
 ## PRAGMA-ENT paper
-* Kohei Ichikawa, Pongsakorn U-chupala, Che Huang, Chawanat Nakasan, Te-Lung Liu, Jo-Yu Chang, Li-Chi Ku, Whey-Fone Tsai, Jason Haga, Hiroaki Yamanaka, Eiji Kawai, Yoshiyuki Kido, Susumu Date, Shinji Shimojo, Philip Papadopoulos, Mauricio Tsugawa, Matthew Collins, Kyuho Jeong, Renato Figueiredo, and Jose Fortes, "Pragma-Ent: an International Sdn Testbed for a Cyberinfrastructure in the Pacific Rim," Concurrency And Computation: Practice And Experience, e4138 March 2017. [(link)](https://doi.org/10.1002/cpe.4138)
+* Kohei Ichikawa, Pongsakorn U-chupala, Che Huang, Chawanat Nakasan, Te-Lung Liu, Jo-Yu Chang, Li-Chi Ku, Whey-Fone Tsai, Jason Haga, Hiroaki Yamanaka, Eiji Kawai, Yoshiyuki Kido, Susumu Date, Shinji Shimojo, Philip Papadopoulos, Mauricio Tsugawa, Matthew Collins, Kyuho Jeong, Renato Figueiredo, and Jose Fortes, "Pragma-ENT: an International Sdn Testbed for a Cyberinfrastructure in the Pacific Rim," Concurrency And Computation: Practice And Experience, e4138 March 2017. [(link)](https://doi.org/10.1002/cpe.4138)
 
 ## Other related papers
 ### Infrastracture
