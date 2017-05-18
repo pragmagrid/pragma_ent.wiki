@@ -1,5 +1,5 @@
 ## PRAGMA-ENT paper
-* Kohei Ichikawa, Mauricio Tsugawa, Jason Haga, Hiroaki Yamanaka, Te-Lung Liu, Yoshiyuki Kido, Pongsakorn U-Chupala, Che Huang, Chawanat Nakasan, Jo-Yu Chang, Li-Chi Ku, Whey-Fone Tsai, Susumu Date, Shinji Shimojo, Philip Papadopoulos and Jose Fortes, “PRAGMA-ENT: Exposing SDN Concepts to Domain Scientists in the Pacific Rim,” PRAGMA Workshop on International Clouds for Data Science (PRAGMA-ICDS 2015), Oct. 2015. [(link)](http://arxiv.org/abs/1509.08420)
+* Kohei Ichikawa, Pongsakorn U-chupala, Che Huang, Chawanat Nakasan, Te-Lung Liu, Jo-Yu Chang, Li-Chi Ku, Whey-Fone Tsai, Jason Haga, Hiroaki Yamanaka, Eiji Kawai, Yoshiyuki Kido, Susumu Date, Shinji Shimojo, Philip Papadopoulos, Mauricio Tsugawa, Matthew Collins, Kyuho Jeong, Renato Figueiredo, and Jose Fortes, "Pragma-Ent: an International Sdn Testbed for a Cyberinfrastructure in the Pacific Rim," Concurrency And Computation: Practice And Experience, e4138 March 2017. [(link)](https://doi.org/10.1002/cpe.4138)
 
 ## Other related papers
 ### Infrastracture
