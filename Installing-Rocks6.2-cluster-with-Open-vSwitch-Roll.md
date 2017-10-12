@@ -91,14 +91,14 @@ need to update this RPM. Please download from [rocks-command-kvm RPM](https://gi
 The installation commands for frontend are:
 
     cp rocks-command-kvm-6.2-3.x86_64.rpm  /export/rocks/install/contrib/6.2/x86_64/RPMS/
-    (cd /export/rocks/install/; rocks create distort)
+    (cd /export/rocks/install/; rocks create distro)
     yum clean all
     yum list rocks-command-kvm
     yum update rocks-command-kvm
 
 To install on vm-containers:
 
-    rocks run host vm-container "yum update rocks-command-kvm"
+    rocks run host vm-container "yum clean all; yum update rocks-command-kvm"
 
 ### Reinstalling vm-container nodes (optional)
 The above commands will add RPMs and the vm-containers do not need to be reinstalled.
